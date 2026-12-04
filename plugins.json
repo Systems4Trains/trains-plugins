@@ -1,4 +1,25 @@
 {
   "schema": 2,
-  "plugins": []
+  "plugins": [
+    {
+      "id": "wz-fremo-plugin",
+      "repo": "Systems4Trains/railstock-plugin-fremo",
+      "version": "0.0.1",
+      "name": "FREMO",
+      "minAppVersion": "0.0.1",
+      "description": "Plugin helps to work with FREMO.",
+      "author": "Wojciech Zygmunt <wojzygzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt"
+    },
+    {
+      "id": "wz-gallery-plugin",
+      "repo": "Systems4Trains/railstock-plugin-gallery",
+      "version": "0.0.1",
+      "name": "Gallery",
+      "minAppVersion": "0.0.1",
+      "description": "Add photos of wagons.",
+      "author": "Wojciech Zygmunt <wojzygzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt"
+    }
+  ]
 }
