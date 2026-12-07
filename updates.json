@@ -1,10 +1,10 @@
 {
   "version": "0.0.3",
-  "notes": "Idzie Nowsze ...",
-  "pub_date": "2026-12-07T13:39:19Z",
+  "notes": "Idzie nowsze",
+  "pub_date": "2026-12-07T13:45:33Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURDBoemVtaGlyVnM0c0lNNXRLL01UVFIzUFVBZ3J4anhheUFkZTNqRTRwWE9XYi9abVlLdE96dDVuZVBCUi9DbVJvQytvSlJGM3hsRWxMY0FqMHZxUytWTzJvbE51OUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUwNzMyCWZpbGU6VHJhaW5zIEludmVudG9yeV8wLjAuM194NjQtc2V0dXAuZXhlCmxzM2FkL2ltWnZuVUJLZnNEWEkrTlNsMnkrYW9EdzdkMWh0bFZURU5GeTVtUEZ6RGJSakpzYUVMa3NRdFk1OTJCejFrYXBaeiswUlA0S3dwRjZIREFBPT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURDBoemVtaGlyVnJybHBobHl4MFlyeGNRNEJnK1oxMVNpem9yTFFXa3BucXVmd0RBcDlZZFNFNEdNcnpYNkp2dnlQMWt5WFA0Q1JTMUM5QTBVdU93TVd0U0swT0Jramc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUxMDk5CWZpbGU6VHJhaW5zIEludmVudG9yeV8wLjAuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjMKS0xJMVJsU3ZiandKNS9rQ1RkaVEzRy9yTGhpTTU2dzRQWmpDL0FTdTBncHU3UGNjMm1Wa2dZT0I5QjhRMnJPYkxDV0ZXL3hjemR1TVk5VFlRL1JaQnc9PQo=",
       "url": "https://github.com/Systems4Trains/trains-plugins/releases/download/app-v0.0.3/Trains-Inventory_0.0.3_x64-setup.exe"
     }
   }
