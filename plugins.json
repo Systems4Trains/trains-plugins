@@ -2,6 +2,16 @@
   "schema": 2,
   "plugins": [
     {
+      "id": "wz-decoders-plugin",
+      "repo": "Systems4Trains/railstock-plugin-decoders",
+      "version": "0.1.0",
+      "name": "Dekodery",
+      "minAppVersion": "0.0.1",
+      "description": "Dekodery zamontowane w taborze (ESU, ZIMO i inne): model, adres, złącze, projekt dźwiękowy oraz klawisze funkcyjne F0–F68 pokazane jako pulpit, z wczytywaniem tabeli funkcji ze strony projektu.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt"
+    },
+    {
       "id": "wz-fremo-plugin",
       "repo": "Systems4Trains/railstock-plugin-fremo",
       "version": "0.0.1",
@@ -14,11 +24,21 @@
     {
       "id": "wz-gallery-plugin",
       "repo": "Systems4Trains/railstock-plugin-gallery",
-      "version": "0.0.1",
-      "name": "Gallery",
+      "version": "0.0.3",
+      "name": "Galeria",
       "minAppVersion": "0.0.1",
-      "description": "Add photos of wagons.",
-      "author": "Wojciech Zygmunt <wojzygzp@gmail.com>",
+      "description": "Zdjęcia wagonów: dodawanie, kolejność, usuwanie, podgląd i zdjęcie domyślne. Pliki w folderze projektu files/wz-gallery-plugin.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt"
+    },
+    {
+      "id": "wz-malatura-plugin",
+      "repo": "Systems4Trains/railstock-plugin-malatura",
+      "version": "0.1.1",
+      "name": "Malatura",
+      "minAppVersion": "0.0.1",
+      "description": "Opis malowania taboru: kolory części pojazdu z wzornika RAL Classic lub własne, farby modelarskie, opis z formatowaniem, oznaczenia, kalkomanie, patynowanie, źródła i zdjęcia malowania (oryginał, model, detale, schemat) pokazywane na górze zakładki.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
       "authorUrl": "https://github.com/wzygmunt"
     },
     {
@@ -28,6 +48,16 @@
       "name": "RFID",
       "minAppVersion": "0.0.1",
       "description": "Tagi RFID obiektów: wiele tagów na wagon lub lokomotywę, z opisem (np. przód, tył).",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt"
+    },
+    {
+      "id": "wz-train-set-plugin",
+      "repo": "Systems4Trains/railstock-plugin-train-set",
+      "version": "0.1.0",
+      "name": "Składy",
+      "minAppVersion": "0.0.1",
+      "description": "Składy pociągów: dodawanie pojazdu do jednego lub wielu składów i ich wariantów (inna lokomotywa, inny odcinek trasy), kolejność w składzie i podgląd składu ze zdjęciami pojazdów.",
       "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
       "authorUrl": "https://github.com/wzygmunt"
     }
