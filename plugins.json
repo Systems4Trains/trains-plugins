@@ -20,6 +20,16 @@
       "description": "Add photos of wagons.",
       "author": "Wojciech Zygmunt <wojzygzp@gmail.com>",
       "authorUrl": "https://github.com/wzygmunt"
+    },
+    {
+      "id": "wz-rfid-plugin",
+      "repo": "Systems4Trains/railstock-plugin-rfid",
+      "version": "0.0.3",
+      "name": "RFID",
+      "minAppVersion": "0.0.1",
+      "description": "Tagi RFID obiektów: wiele tagów na wagon lub lokomotywę, z opisem (np. przód, tył).",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt"
     }
   ]
 }
