@@ -1,11 +1,11 @@
 {
-  "version": "0.0.5",
-  "notes": "Pierwsza publiczna",
-  "pub_date": "2026-12-08T08:52:52Z",
+  "version": "0.0.6",
+  "notes": "Więcej informacji podstawowych",
+  "pub_date": "2026-12-09T07:52:01Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURDBoemVtaGlyVnJJeDlaM1JDd0wvU0tOQzNYczZiTDlSNHUwNTB5aGRkRjVLeEhOUDVLTmw5Q1ZTWHR2ZlFnQ3hVc2VWUzlKci80bzlEREJJZDVyazhMdUY3ZG1zckFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE5OTU4CWZpbGU6VHJhaW5zIEludmVudG9yeV8wLjAuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjUKSDh2anhEYi80VkU2UUpvVnU1STFyYzc0VDVqS0JCNUNxQm1IN1ZQRHpDL0NsRHNNd1QzNzZ5UE1DUmJLZmt6dk1xaE1MNHhwQm5NUFVqVkJqQW1vQ3c9PQo=",
-      "url": "https://github.com/Systems4Trains/trains-plugins/releases/download/app-v0.0.5/Trains-Inventory_0.0.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURDBoemVtaGlyVms5UjY5TDMyd3M2MTBkb0VNVnltdE5SY081b3JiTUtxbGlMQXVSQkZwa2Y0dFhvWmFLelFpN3k0L1NNMVJvSjF3YVg1ZDlwMWRWY0hWd2VDRFVQL2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAyNzAzCWZpbGU6VHJhaW5zIEludmVudG9yeV8wLjAuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjYKMUQ5aWhWN240eXA4TnB3TzEvaktrUkdVMk1OdSt1RnFROXRQeU42NytVVWxUcVQ4VEtuemd6eXhKR1ExNnNsTEd3UDNDOC9oMTBFYjRqYnZQZ0tLRGc9PQo=",
+      "url": "https://github.com/Systems4Trains/trains-plugins/releases/download/app-v0.0.6/Trains-Inventory_0.0.6_x64-setup.exe"
     }
   }
 }
