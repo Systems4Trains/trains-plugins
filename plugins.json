@@ -4,62 +4,256 @@
     {
       "id": "wz-decoders-plugin",
       "repo": "Systems4Trains/railstock-plugin-decoders",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "name": "Dekodery",
       "minAppVersion": "0.0.1",
       "description": "Dekodery zamontowane w taborze (ESU, ZIMO i inne): model, adres, złącze, projekt dźwiękowy oraz klawisze funkcyjne F0–F68 pokazane jako pulpit, z wczytywaniem tabeli funkcji ze strony projektu.",
       "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
-      "authorUrl": "https://github.com/wzygmunt"
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Dekodery",
+          "description": "Dekodery zamontowane w taborze (ESU, ZIMO i inne): model, adres, złącze, projekt dźwiękowy oraz klawisze funkcyjne pokazane jako pulpit, z wczytywaniem tabeli funkcji ze strony projektu."
+        },
+        "en": {
+          "name": "Decoders",
+          "description": "Decoders fitted in the rolling stock (ESU, ZIMO and others): model, address, interface, sound project and function keys shown as a keypad, with function tables loaded from the project’s page."
+        },
+        "de": {
+          "name": "Decoder",
+          "description": "In Fahrzeuge eingebaute Decoder (ESU, ZIMO und andere): Modell, Adresse, Schnittstelle, Soundprojekt und Funktionstasten als Tastenfeld, mit Import der Funktionstabelle von der Projektseite."
+        },
+        "fr": {
+          "name": "Décodeurs",
+          "description": "Décodeurs montés dans le matériel roulant (ESU, ZIMO et autres) : modèle, adresse, interface, projet sonore et touches de fonction en pupitre, avec import de la table des fonctions depuis la page du projet."
+        },
+        "cs": {
+          "name": "Dekodéry",
+          "description": "Dekodéry namontované ve vozidlech (ESU, ZIMO a další): model, adresa, rozhraní, zvukový projekt a funkční klávesy jako pult, s načtením tabulky funkcí ze stránky projektu."
+        },
+        "sk": {
+          "name": "Dekodéry",
+          "description": "Dekodéry namontované vo vozidlách (ESU, ZIMO a ďalšie): model, adresa, rozhranie, zvukový projekt a funkčné klávesy ako pult, s načítaním tabuľky funkcií zo stránky projektu."
+        },
+        "hu": {
+          "name": "Dekóderek",
+          "description": "A járművekbe épített dekóderek (ESU, ZIMO és mások): típus, cím, csatlakozó, hangprojekt és a funkcióbillentyűk billentyűzetként, a funkciótáblázat betöltésével a projekt oldaláról."
+        },
+        "it": {
+          "name": "Decoder",
+          "description": "Decoder montati sul materiale rotabile (ESU, ZIMO e altri): modello, indirizzo, interfaccia, progetto sonoro e tasti funzione mostrati come pulsantiera, con caricamento della tabella delle funzioni dalla pagina del progetto."
+        }
+      }
     },
     {
       "id": "wz-fremo-plugin",
       "repo": "Systems4Trains/railstock-plugin-fremo",
-      "version": "0.0.1",
+      "version": "0.2.0",
       "name": "FREMO",
       "minAppVersion": "0.0.1",
-      "description": "Plugin helps to work with FREMO.",
+      "description": "Vehicle cards for FREMO meetings: locomotive, passenger and freight wagon cards, the inventory card and the FRED label. Filled from the vehicle’s data, with a preview and printing.",
       "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
-      "authorUrl": "https://github.com/wzygmunt"
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "FREMO",
+          "description": "Karty pojazdów na spotkania FREMO: karta lokomotywy, wagonu osobowego i towarowego, karta inwentarzowa i naklejka FRED. Wypełniane danymi pojazdu, z podglądem i drukiem."
+        },
+        "en": {
+          "name": "FREMO",
+          "description": "Vehicle cards for FREMO meetings: locomotive, passenger and freight wagon cards, the inventory card and the FRED label. Filled from the vehicle’s data, with a preview and printing."
+        },
+        "de": {
+          "name": "FREMO",
+          "description": "Fahrzeugkarten für FREMO-Treffen: Lok-, Reisezug- und Güterwagenkarten, Inventarkarte und FRED-Etikett. Aus den Fahrzeugdaten gefüllt, mit Vorschau und Druck."
+        },
+        "fr": {
+          "name": "FREMO",
+          "description": "Fiches de véhicules pour les rencontres FREMO : fiches de locomotive, de voiture et de wagon, fiche d’inventaire et étiquette FRED. Remplies avec les données du véhicule, avec aperçu et impression."
+        },
+        "cs": {
+          "name": "FREMO",
+          "description": "Karty vozidel pro setkání FREMO: karta lokomotivy, osobního a nákladního vozu, inventární karta a štítek FRED. Vyplněné údaji vozidla, s náhledem a tiskem."
+        },
+        "sk": {
+          "name": "FREMO",
+          "description": "Karty vozidiel na stretnutia FREMO: karta lokomotívy, osobného a nákladného vozňa, inventárna karta a štítok FRED. Vyplnené údajmi vozidla, s náhľadom a tlačou."
+        },
+        "hu": {
+          "name": "FREMO",
+          "description": "Járműkártyák FREMO-találkozókra: mozdony-, személykocsi- és teherkocsi-kártya, leltárkártya és FRED-címke. A jármű adataiból kitöltve, előnézettel és nyomtatással."
+        },
+        "it": {
+          "name": "FREMO",
+          "description": "Schede dei veicoli per gli incontri FREMO: schede di locomotiva, carrozza e carro merci, scheda d’inventario ed etichetta FRED. Compilate con i dati del veicolo, con anteprima e stampa."
+        }
+      }
     },
     {
       "id": "wz-gallery-plugin",
       "repo": "Systems4Trains/railstock-plugin-gallery",
-      "version": "0.0.3",
+      "version": "0.1.0",
       "name": "Galeria",
       "minAppVersion": "0.0.1",
       "description": "Zdjęcia wagonów: dodawanie, kolejność, usuwanie, podgląd i zdjęcie domyślne. Pliki w folderze projektu files/wz-gallery-plugin.",
       "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
-      "authorUrl": "https://github.com/wzygmunt"
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Galeria",
+          "description": "Zdjęcia wagonów: dodawanie, kolejność, usuwanie, podgląd i zdjęcie domyślne. Pliki w folderze projektu files/wz-gallery-plugin."
+        },
+        "en": {
+          "name": "Gallery",
+          "description": "Vehicle photos: adding, order, deleting, preview and the default photo. Files in the project folder files/wz-gallery-plugin."
+        },
+        "de": {
+          "name": "Galerie",
+          "description": "Fahrzeugfotos: Hinzufügen, Reihenfolge, Löschen, Vorschau und Standardfoto. Dateien im Projektordner files/wz-gallery-plugin."
+        },
+        "fr": {
+          "name": "Galerie",
+          "description": "Photos des véhicules : ajout, ordre, suppression, aperçu et photo par défaut. Fichiers dans le dossier du projet files/wz-gallery-plugin."
+        },
+        "cs": {
+          "name": "Galerie",
+          "description": "Fotky vozidel: přidávání, pořadí, mazání, náhled a výchozí fotka. Soubory ve složce projektu files/wz-gallery-plugin."
+        },
+        "sk": {
+          "name": "Galéria",
+          "description": "Fotky vozidiel: pridávanie, poradie, mazanie, náhľad a predvolená fotka. Súbory v priečinku projektu files/wz-gallery-plugin."
+        },
+        "hu": {
+          "name": "Galéria",
+          "description": "Járműfotók: hozzáadás, sorrend, törlés, előnézet és alapértelmezett fotó. A fájlok a projekt files/wz-gallery-plugin mappájában."
+        },
+        "it": {
+          "name": "Galleria",
+          "description": "Foto dei veicoli: aggiunta, ordine, eliminazione, anteprima e foto predefinita. File nella cartella del progetto files/wz-gallery-plugin."
+        }
+      }
     },
     {
       "id": "wz-malatura-plugin",
       "repo": "Systems4Trains/railstock-plugin-malatura",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "name": "Malatura",
       "minAppVersion": "0.0.1",
       "description": "Opis malowania taboru: kolory części pojazdu z wzornika RAL Classic lub własne, farby modelarskie, opis z formatowaniem, oznaczenia, kalkomanie, patynowanie, źródła i zdjęcia malowania (oryginał, model, detale, schemat) pokazywane na górze zakładki.",
       "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
-      "authorUrl": "https://github.com/wzygmunt"
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Malatura",
+          "description": "Opis malowania taboru: kolory części pojazdu z wzornika RAL Classic lub własne, farby modelarskie, opis z formatowaniem, oznaczenia, kalkomanie, patynowanie, źródła i zdjęcia malowania."
+        },
+        "en": {
+          "name": "Livery",
+          "description": "Rolling stock liveries: colours of the vehicle’s parts from the RAL Classic fan deck or custom, model paints, formatted description, markings, decals, weathering, sources and livery photos."
+        },
+        "de": {
+          "name": "Lackierung",
+          "description": "Lackierungen der Fahrzeuge: Farben der Fahrzeugteile aus dem RAL-Classic-Fächer oder eigene, Modellfarben, formatierte Beschreibung, Anschriften, Abziehbilder, Alterung, Quellen und Fotos."
+        },
+        "fr": {
+          "name": "Livrée",
+          "description": "Livrées du matériel roulant : couleurs des parties du véhicule du nuancier RAL Classic ou personnalisées, peintures de modélisme, description formatée, inscriptions, décalcomanies, patine, sources et photos."
+        },
+        "cs": {
+          "name": "Nátěr",
+          "description": "Nátěry vozidel: barvy částí vozidla ze vzorníku RAL Classic nebo vlastní, modelářské barvy, formátovaný popis, označení, obtisky, patinování, zdroje a fotky."
+        },
+        "sk": {
+          "name": "Náter",
+          "description": "Nátery vozidiel: farby častí vozidla zo vzorkovníka RAL Classic alebo vlastné, modelárske farby, formátovaný popis, označenia, obtlačky, patinovanie, zdroje a fotky."
+        },
+        "hu": {
+          "name": "Festés",
+          "description": "Járművek festése: a járműrészek színei a RAL Classic skálából vagy sajátok, makettfestékek, formázott leírás, feliratok, matricák, patinázás, források és fotók."
+        },
+        "it": {
+          "name": "Livrea",
+          "description": "Livree del materiale rotabile: colori delle parti del veicolo dalla mazzetta RAL Classic o personalizzati, colori per modellismo, descrizione formattata, scritte, decalcomanie, invecchiamento, fonti e foto."
+        }
+      }
     },
     {
       "id": "wz-rfid-plugin",
       "repo": "Systems4Trains/railstock-plugin-rfid",
-      "version": "0.0.3",
+      "version": "0.1.0",
       "name": "RFID",
       "minAppVersion": "0.0.1",
       "description": "Tagi RFID obiektów: wiele tagów na wagon lub lokomotywę, z opisem (np. przód, tył).",
       "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
-      "authorUrl": "https://github.com/wzygmunt"
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "en": {
+          "description": "RFID tags of items: several tags per wagon or locomotive, each with a note (e.g. front, rear)."
+        },
+        "de": {
+          "description": "RFID-Tags der Fahrzeuge: mehrere Tags pro Wagen oder Lok, jeweils mit Notiz (z. B. vorn, hinten)."
+        },
+        "fr": {
+          "description": "Tags RFID des véhicules : plusieurs tags par wagon ou locomotive, chacun avec une note (p. ex. avant, arrière)."
+        },
+        "cs": {
+          "description": "RFID tagy vozidel: více tagů na vůz nebo lokomotivu, každý s poznámkou (např. přední, zadní)."
+        },
+        "sk": {
+          "description": "RFID tagy vozidiel: viac tagov na vozeň alebo lokomotívu, každý s poznámkou (napr. predný, zadný)."
+        },
+        "hu": {
+          "description": "Járművek RFID-címkéi: kocsinként vagy mozdonyonként több címke, mindegyik megjegyzéssel (pl. eleje, vége)."
+        },
+        "it": {
+          "name": "RFID",
+          "description": "Tag RFID degli oggetti: più tag per carro o locomotiva, con una nota (ad es. anteriore, posteriore)."
+        }
+      }
     },
     {
       "id": "wz-train-set-plugin",
       "repo": "Systems4Trains/railstock-plugin-train-set",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "name": "Składy",
       "minAppVersion": "0.0.1",
       "description": "Składy pociągów: dodawanie pojazdu do jednego lub wielu składów i ich wariantów (inna lokomotywa, inny odcinek trasy), kolejność w składzie i podgląd składu ze zdjęciami pojazdów.",
       "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
-      "authorUrl": "https://github.com/wzygmunt"
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Składy",
+          "description": "Składy pociągów: dodawanie pojazdu do jednego lub wielu składów i ich wariantów, kolejność w składzie i podgląd składu ze zdjęciami pojazdów."
+        },
+        "en": {
+          "name": "Train sets",
+          "description": "Train sets: adding a vehicle to one or more sets and their variants, the order in the train and a preview of the train with vehicle photos."
+        },
+        "de": {
+          "name": "Zuggarnituren",
+          "description": "Zuggarnituren: Fahrzeuge zu einer oder mehreren Garnituren und ihren Varianten hinzufügen, Reihenfolge im Zug und Vorschau mit Fahrzeugfotos."
+        },
+        "fr": {
+          "name": "Compositions",
+          "description": "Compositions de trains : ajout d’un véhicule à une ou plusieurs compositions et leurs variantes, ordre dans le train et aperçu avec les photos des véhicules."
+        },
+        "cs": {
+          "name": "Soupravy",
+          "description": "Vlakové soupravy: přidání vozidla do jedné či více souprav a jejich variant, pořadí ve vlaku a náhled soupravy s fotkami vozidel."
+        },
+        "sk": {
+          "name": "Súpravy",
+          "description": "Vlakové súpravy: pridanie vozidla do jednej či viacerých súprav a ich variantov, poradie vo vlaku a náhľad súpravy s fotkami vozidiel."
+        },
+        "hu": {
+          "name": "Szerelvények",
+          "description": "Vonatszerelvények: jármű hozzáadása egy vagy több szerelvényhez és változataikhoz, sorrend a vonatban és előnézet a járművek fotóival."
+        },
+        "it": {
+          "name": "Composizioni",
+          "description": "Composizioni dei treni: aggiunta di un veicolo a una o più composizioni e alle loro varianti, ordine nel treno e anteprima con le foto dei veicoli."
+        }
+      }
     }
   ]
 }
