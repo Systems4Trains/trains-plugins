@@ -581,7 +581,9 @@
           "name": "Eventi",
           "description": "Eventi di modellismo (FREMO, mostre, mercatini…) con i rotabili portati e l’iscrizione per l’organizzatore (CSV, JSON, stampa) scegliendo ogni campo."
         }
-      }
+      },
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
     }
   ]
 }
