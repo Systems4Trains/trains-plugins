@@ -46,6 +46,138 @@
       }
     },
     {
+      "id": "wz-eras-de-plugin",
+      "repo": "Systems4Trains/railstock-plugin-eras-de",
+      "version": "0.1.0",
+      "name": "Epoki – Niemcy",
+      "minAppVersion": "0.0.1",
+      "description": "Szczegółowy podział na epoki i okresy modelarskie według normy NEM 806 D: lata i to, co je wyróżnia.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Epoki – Niemcy",
+          "description": "Szczegółowy podział na epoki i okresy modelarskie według normy NEM 806 D: lata i to, co je wyróżnia."
+        },
+        "en": {
+          "name": "Eras – Germany",
+          "description": "Detailed modelling epochs and periods after NEM 806 D: years and what marks each of them."
+        },
+        "de": {
+          "name": "Epochen – Deutschland",
+          "description": "Genaue Einteilung in Epochen und Perioden nach NEM 806 D: Zeiträume und ihre Merkmale."
+        },
+        "fr": {
+          "name": "Époques – Allemagne",
+          "description": "Découpage détaillé en époques et périodes selon NEM 806 D : années et caractéristiques."
+        },
+        "cs": {
+          "name": "Epochy – Německo",
+          "description": "Podrobné členění na epochy a období podle NEM 806 D: roky a jejich znaky."
+        },
+        "sk": {
+          "name": "Epochy – Nemecko",
+          "description": "Podrobné členenie na epochy a obdobia podľa NEM 806 D: roky a ich znaky."
+        },
+        "hu": {
+          "name": "Korszakok – Németország",
+          "description": "Részletes korszak- és időszakbeosztás a NEM 806 D szerint: évek és jellemzők."
+        },
+        "it": {
+          "name": "Epoche – Germania",
+          "description": "Suddivisione dettagliata in epoche e periodi secondo NEM 806 D: anni e caratteristiche."
+        }
+      }
+    },
+    {
+      "id": "wz-eras-pl-plugin",
+      "repo": "Systems4Trains/railstock-plugin-eras-pl",
+      "version": "0.1.0",
+      "name": "Epoki – Polska",
+      "minAppVersion": "0.0.1",
+      "description": "Szczegółowy podział na epoki i okresy modelarskie według normy NEM 825 PL: lata i to, co je wyróżnia.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Epoki – Polska",
+          "description": "Szczegółowy podział na epoki i okresy modelarskie według normy NEM 825 PL: lata i to, co je wyróżnia."
+        },
+        "en": {
+          "name": "Eras – Poland",
+          "description": "Detailed modelling epochs and periods after NEM 825 PL: years and what marks each of them."
+        },
+        "de": {
+          "name": "Epochen – Polen",
+          "description": "Genaue Einteilung in Epochen und Perioden nach NEM 825 PL: Zeiträume und ihre Merkmale."
+        },
+        "fr": {
+          "name": "Époques – Pologne",
+          "description": "Découpage détaillé en époques et périodes selon NEM 825 PL : années et caractéristiques."
+        },
+        "cs": {
+          "name": "Epochy – Polsko",
+          "description": "Podrobné členění na epochy a období podle NEM 825 PL: roky a jejich znaky."
+        },
+        "sk": {
+          "name": "Epochy – Poľsko",
+          "description": "Podrobné členenie na epochy a obdobia podľa NEM 825 PL: roky a ich znaky."
+        },
+        "hu": {
+          "name": "Korszakok – Lengyelország",
+          "description": "Részletes korszak- és időszakbeosztás a NEM 825 PL szerint: évek és jellemzők."
+        },
+        "it": {
+          "name": "Epoche – Polonia",
+          "description": "Suddivisione dettagliata in epoche e periodi secondo NEM 825 PL: anni e caratteristiche."
+        }
+      }
+    },
+    {
+      "id": "wz-eras-it-plugin",
+      "repo": "Systems4Trains/railstock-plugin-eras-it",
+      "version": "0.1.0",
+      "name": "Epoki – Włochy",
+      "minAppVersion": "0.0.1",
+      "description": "Szczegółowy podział na epoki i okresy modelarskie według normy NEM 814 I: lata i to, co je wyróżnia.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Epoki – Włochy",
+          "description": "Szczegółowy podział na epoki i okresy modelarskie według normy NEM 814 I: lata i to, co je wyróżnia."
+        },
+        "en": {
+          "name": "Eras – Italy",
+          "description": "Detailed modelling epochs and periods after NEM 814 I: years and what marks each of them."
+        },
+        "de": {
+          "name": "Epochen – Italien",
+          "description": "Genaue Einteilung in Epochen und Perioden nach NEM 814 I: Zeiträume und ihre Merkmale."
+        },
+        "fr": {
+          "name": "Époques – Italie",
+          "description": "Découpage détaillé en époques et périodes selon NEM 814 I : années et caractéristiques."
+        },
+        "cs": {
+          "name": "Epochy – Itálie",
+          "description": "Podrobné členění na epochy a období podle NEM 814 I: roky a jejich znaky."
+        },
+        "sk": {
+          "name": "Epochy – Taliansko",
+          "description": "Podrobné členenie na epochy a obdobia podľa NEM 814 I: roky a ich znaky."
+        },
+        "hu": {
+          "name": "Korszakok – Olaszország",
+          "description": "Részletes korszak- és időszakbeosztás a NEM 814 I szerint: évek és jellemzők."
+        },
+        "it": {
+          "name": "Epoche – Italia",
+          "description": "Suddivisione dettagliata in epoche e periodi secondo NEM 814 I: anni e caratteristiche."
+        }
+      }
+    },
+    {
       "id": "wz-fremo-plugin",
       "repo": "Systems4Trains/railstock-plugin-fremo",
       "version": "0.2.0",
@@ -178,6 +310,138 @@
       }
     },
     {
+      "id": "wz-railway-operators-de-plugin",
+      "repo": "Systems4Trains/railstock-plugin-railway-operators-de",
+      "version": "0.2.0",
+      "name": "Przewoźnicy – Niemcy",
+      "minAppVersion": "0.0.1",
+      "description": "Zarządy kolei i przewoźnicy, państwowi, prywatni i historyczni, z logo w polu „Zarząd / przewoźnik”.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Przewoźnicy – Niemcy",
+          "description": "Zarządy kolei i przewoźnicy, państwowi, prywatni i historyczni, z logo w polu „Zarząd / przewoźnik”."
+        },
+        "en": {
+          "name": "Railway operators – Germany",
+          "description": "Railways and operators, state, private and historical, with their logos in the “Railway / operator” field."
+        },
+        "de": {
+          "name": "Bahnbetreiber – Deutschland",
+          "description": "Bahnverwaltungen und Betreiber, staatlich, privat und historisch, mit Logo im Feld „Bahnverwaltung / Betreiber“."
+        },
+        "fr": {
+          "name": "Opérateurs ferroviaires – Allemagne",
+          "description": "Réseaux et opérateurs, publics, privés et historiques, avec leur logo dans le champ « Réseau / exploitant »."
+        },
+        "cs": {
+          "name": "Železniční dopravci – Německo",
+          "description": "Železniční správy a dopravci, státní, soukromí i historičtí, s logem v poli „Železniční správa / dopravce“."
+        },
+        "sk": {
+          "name": "Železniční dopravcovia – Nemecko",
+          "description": "Železničné správy a dopravcovia, štátni, súkromní aj historickí, s logom v poli „Železničná správa / dopravca“."
+        },
+        "hu": {
+          "name": "Vasúttársaságok – Németország",
+          "description": "Vasúttársaságok és üzemeltetők – állami, magán és történelmi –, logóval a „Vasúttársaság / üzemeltető” mezőben."
+        },
+        "it": {
+          "name": "Operatori ferroviari – Germania",
+          "description": "Amministrazioni e operatori ferroviari, statali, privati e storici, con il logo nel campo “Amministrazione / impresa”."
+        }
+      }
+    },
+    {
+      "id": "wz-railway-operators-pl-plugin",
+      "repo": "Systems4Trains/railstock-plugin-railway-operators-pl",
+      "version": "0.4.0",
+      "name": "Przewoźnicy – Polska",
+      "minAppVersion": "0.0.1",
+      "description": "Zarządy kolei i przewoźnicy, państwowi, prywatni i historyczni, z logo w polu „Zarząd / przewoźnik”.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Przewoźnicy – Polska",
+          "description": "Zarządy kolei i przewoźnicy, państwowi, prywatni i historyczni, z logo w polu „Zarząd / przewoźnik”."
+        },
+        "en": {
+          "name": "Railway operators – Poland",
+          "description": "Railways and operators, state, private and historical, with their logos in the “Railway / operator” field."
+        },
+        "de": {
+          "name": "Bahnbetreiber – Polen",
+          "description": "Bahnverwaltungen und Betreiber, staatlich, privat und historisch, mit Logo im Feld „Bahnverwaltung / Betreiber“."
+        },
+        "fr": {
+          "name": "Opérateurs ferroviaires – Pologne",
+          "description": "Réseaux et opérateurs, publics, privés et historiques, avec leur logo dans le champ « Réseau / exploitant »."
+        },
+        "cs": {
+          "name": "Železniční dopravci – Polsko",
+          "description": "Železniční správy a dopravci, státní, soukromí i historičtí, s logem v poli „Železniční správa / dopravce“."
+        },
+        "sk": {
+          "name": "Železniční dopravcovia – Poľsko",
+          "description": "Železničné správy a dopravcovia, štátni, súkromní aj historickí, s logom v poli „Železničná správa / dopravca“."
+        },
+        "hu": {
+          "name": "Vasúttársaságok – Lengyelország",
+          "description": "Vasúttársaságok és üzemeltetők – állami, magán és történelmi –, logóval a „Vasúttársaság / üzemeltető” mezőben."
+        },
+        "it": {
+          "name": "Operatori ferroviari – Polonia",
+          "description": "Amministrazioni e operatori ferroviari, statali, privati e storici, con il logo nel campo “Amministrazione / impresa”."
+        }
+      }
+    },
+    {
+      "id": "wz-railway-operators-it-plugin",
+      "repo": "Systems4Trains/railstock-plugin-railway-operators-it",
+      "version": "0.2.0",
+      "name": "Przewoźnicy – Włochy",
+      "minAppVersion": "0.0.1",
+      "description": "Zarządy kolei i przewoźnicy, państwowi, prywatni i historyczni, z logo w polu „Zarząd / przewoźnik”.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Przewoźnicy – Włochy",
+          "description": "Zarządy kolei i przewoźnicy, państwowi, prywatni i historyczni, z logo w polu „Zarząd / przewoźnik”."
+        },
+        "en": {
+          "name": "Railway operators – Italy",
+          "description": "Railways and operators, state, private and historical, with their logos in the “Railway / operator” field."
+        },
+        "de": {
+          "name": "Bahnbetreiber – Italien",
+          "description": "Bahnverwaltungen und Betreiber, staatlich, privat und historisch, mit Logo im Feld „Bahnverwaltung / Betreiber“."
+        },
+        "fr": {
+          "name": "Opérateurs ferroviaires – Italie",
+          "description": "Réseaux et opérateurs, publics, privés et historiques, avec leur logo dans le champ « Réseau / exploitant »."
+        },
+        "cs": {
+          "name": "Železniční dopravci – Itálie",
+          "description": "Železniční správy a dopravci, státní, soukromí i historičtí, s logem v poli „Železniční správa / dopravce“."
+        },
+        "sk": {
+          "name": "Železniční dopravcovia – Taliansko",
+          "description": "Železničné správy a dopravcovia, štátni, súkromní aj historickí, s logom v poli „Železničná správa / dopravca“."
+        },
+        "hu": {
+          "name": "Vasúttársaságok – Olaszország",
+          "description": "Vasúttársaságok és üzemeltetők – állami, magán és történelmi –, logóval a „Vasúttársaság / üzemeltető” mezőben."
+        },
+        "it": {
+          "name": "Operatori ferroviari – Italia",
+          "description": "Amministrazioni e operatori ferroviari, statali, privati e storici, con il logo nel campo “Amministrazione / impresa”."
+        }
+      }
+    },
+    {
       "id": "wz-rfid-plugin",
       "repo": "Systems4Trains/railstock-plugin-rfid",
       "version": "0.1.0",
@@ -214,7 +478,7 @@
     {
       "id": "wz-train-set-plugin",
       "repo": "Systems4Trains/railstock-plugin-train-set",
-      "version": "0.2.0",
+      "version": "0.6.0",
       "name": "Składy",
       "minAppVersion": "0.0.1",
       "description": "Składy pociągów: dodawanie pojazdu do jednego lub wielu składów i ich wariantów (inna lokomotywa, inny odcinek trasy), kolejność w składzie i podgląd składu ze zdjęciami pojazdów.",
@@ -252,6 +516,70 @@
         "it": {
           "name": "Composizioni",
           "description": "Composizioni dei treni: aggiunta di un veicolo a una o più composizioni e alle loro varianti, ordine nel treno e anteprima con le foto dei veicoli."
+        }
+      }
+    },
+    {
+      "id": "wz-wagon-plugin",
+      "repo": "Systems4Trains/railstock-plugin-wagon",
+      "version": "0.3.0",
+      "name": "vagonWEB",
+      "minAppVersion": "0.0.1",
+      "description": "Zestawienia pociągów i wagony z vagonweb.cz: wyszukiwanie pociągu, dobieranie pojazdów z kolekcji do jego zestawienia (z utworzeniem składu) i uzupełnianie danych pojazdu (seria, typ, numer UIC, przewoźnik).",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "vagonWEB",
+          "description": "Zestawienia pociągów i wagony z vagonweb.cz: wyszukiwanie pociągu, dobieranie pojazdów z kolekcji do jego zestawienia (z utworzeniem składu) i uzupełnianie danych pojazdu."
+        },
+        "en": {
+          "name": "vagonWEB",
+          "description": "Train formations and coaches from vagonweb.cz: finding a train, matching vehicles of the collection to its formation (and making a train set of it) and completing a vehicle's data."
+        }
+      }
+    },
+    {
+      "id": "wz-events-plugin",
+      "repo": "Systems4Trains/railstock-plugin-events",
+      "version": "0.1.1",
+      "name": "Wydarzenia",
+      "minAppVersion": "0.0.1",
+      "description": "Wydarzenia modelarskie (FREMO, wystawy, giełdy…) z listą zabranego taboru i zgłoszeniem dla organizatora (CSV, JSON, wydruk) z wyborem każdego pola.",
+      "author": "Wojciech Zygmunt",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Wydarzenia",
+          "description": "Wydarzenia modelarskie (FREMO, wystawy, giełdy…) z listą zabranego taboru i zgłoszeniem dla organizatora (CSV, JSON, wydruk) z wyborem każdego pola."
+        },
+        "en": {
+          "name": "Events",
+          "description": "Model railway events (FREMO, exhibitions, swap meets…) with the rolling stock you take and a registration for the organizer (CSV, JSON, print) with every field chosen by you."
+        },
+        "de": {
+          "name": "Veranstaltungen",
+          "description": "Modellbahn-Veranstaltungen (FREMO, Ausstellungen, Börsen…) mit den mitgenommenen Fahrzeugen und einer Anmeldung für den Veranstalter (CSV, JSON, Druck) mit frei wählbaren Feldern."
+        },
+        "fr": {
+          "name": "Événements",
+          "description": "Événements de modélisme (FREMO, expositions, bourses…) avec le matériel emporté et une inscription pour l’organisateur (CSV, JSON, impression) dont vous choisissez chaque champ."
+        },
+        "cs": {
+          "name": "Události",
+          "description": "Modelářské akce (FREMO, výstavy, burzy…) se seznamem vozidel a přihláškou pro pořadatele (CSV, JSON, tisk) s volbou každého pole."
+        },
+        "sk": {
+          "name": "Udalosti",
+          "description": "Modelárske podujatia (FREMO, výstavy, burzy…) so zoznamom vozidiel a prihláškou pre organizátora (CSV, JSON, tlač) s voľbou každého poľa."
+        },
+        "hu": {
+          "name": "Események",
+          "description": "Modellvasúti események (FREMO, kiállítások, börzék…) a vitt járművekkel és jelentkezéssel a szervezőnek (CSV, JSON, nyomtatás), minden mező külön választható."
+        },
+        "it": {
+          "name": "Eventi",
+          "description": "Eventi di modellismo (FREMO, mostre, mercatini…) con i rotabili portati e l’iscrizione per l’organizzatore (CSV, JSON, stampa) scegliendo ogni campo."
         }
       }
     }

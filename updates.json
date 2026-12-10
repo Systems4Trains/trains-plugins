@@ -1,11 +1,11 @@
 {
-  "version": "0.0.8",
-  "notes": "Tłumaczenia oraz FREMO",
-  "pub_date": "2026-12-09T13:17:37Z",
+  "version": "0.0.9",
+  "notes": "Przewożnicy oraz Epoki",
+  "pub_date": "2026-12-10T13:41:07Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURDBoemVtaGlyVnQyUHVISDNJMHJQZ09YWGVvN0tsU3Q5cTlNR01vVHBhWGF6UERONWdseEthS2pybXlUN3Q3ak90bzlRMHIzNkpSam1jbGRpb1B5ZkJGa1g4aUZYVHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODIyMjQ1CWZpbGU6VHJhaW5zIEludmVudG9yeV8wLjAuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjgKYTdpOEw4YmdtWUY1VHhrTXlMMlVqQjlray84azdldmJWRGFCRWdsQ2tNeEdKUmJCZHZ4Vm00ZSt5dC85Mk5ndEZqYkxwREhFdU40YmFaQ0hPR0p0QkE9PQo=",
-      "url": "https://github.com/Systems4Trains/trains-plugins/releases/download/app-v0.0.8/Trains-Inventory_0.0.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURDBoemVtaGlyVmtKaDF3M3JZdXhyMXA2blpvczdPNW95MGVGazNINVJSYWZqcTB1Y01iMFZGUWM0aEVKS2tvMlp3bm4zWkVia2srb0U3RkpWREtXWTNKLzM0aGNpNVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTEwMDQ0CWZpbGU6VHJhaW5zIEludmVudG9yeV8wLjAuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjkKNXJGSmZ1QmpsMWhoemQ3OVBUOHRDeERnY1g5eDBYbXlMd0ZyZzNwODdoSlYreTdoVDZXOTVJRW5wR25iWU5JUnpFZHpVR0Z6Wm53aDRCVVhMbXhWRHc9PQo=",
+      "url": "https://github.com/Systems4Trains/trains-plugins/releases/download/app-v0.0.9/Trains-Inventory_0.0.9_x64-setup.exe"
     }
   }
 }
