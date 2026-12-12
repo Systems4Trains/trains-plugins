@@ -1,11 +1,11 @@
 {
-  "version": "0.0.9",
-  "notes": "Przewożnicy oraz Epoki",
-  "pub_date": "2026-12-10T13:41:07Z",
+  "version": "0.0.10",
+  "notes": "RP25",
+  "pub_date": "2026-12-12T00:43:51Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURDBoemVtaGlyVmtKaDF3M3JZdXhyMXA2blpvczdPNW95MGVGazNINVJSYWZqcTB1Y01iMFZGUWM0aEVKS2tvMlp3bm4zWkVia2srb0U3RkpWREtXWTNKLzM0aGNpNVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTEwMDQ0CWZpbGU6VHJhaW5zIEludmVudG9yeV8wLjAuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4wLjkKNXJGSmZ1QmpsMWhoemQ3OVBUOHRDeERnY1g5eDBYbXlMd0ZyZzNwODdoSlYreTdoVDZXOTVJRW5wR25iWU5JUnpFZHpVR0Z6Wm53aDRCVVhMbXhWRHc9PQo=",
-      "url": "https://github.com/Systems4Trains/trains-plugins/releases/download/app-v0.0.9/Trains-Inventory_0.0.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURDBoemVtaGlyVnRpZ3UyNXlSSU1MeEpWQWNmdjZLRVl3eHY0VTBsTUpNQ0poaTIxZjY0NEczY3V1Uzc4QWw3TnREOCtVN1R4RW1WaUJ6R0hudXFqUGVwcGZWeHBubndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM2MjExCWZpbGU6VHJhaW5zIEludmVudG9yeV8wLjAuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMC4xMApVT0hTWkY3MHB3cDF4ajk2cUxBQXJtajYzSGpBSWNyQWR4ZXJOZ2VzRDkrczlGU2w2N3ZiR2JHcUhURkRaNWN4bVBITjRvUG5XaHRiL1RXdEhxR2JBUT09Cg==",
+      "url": "https://github.com/Systems4Trains/trains-plugins/releases/download/app-v0.0.10/Trains-Inventory_0.0.10_x64-setup.exe"
     }
   }
 }
