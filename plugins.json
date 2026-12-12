@@ -43,7 +43,9 @@
           "name": "Decoder",
           "description": "Decoder montati sul materiale rotabile (ESU, ZIMO e altri): modello, indirizzo, interfaccia, progetto sonoro e tasti funzione mostrati come pulsantiera, con caricamento della tabella delle funzioni dalla pagina del progetto."
         }
-      }
+      },
+      "added": "2026-12-08",
+      "updated": "2026-12-09"
     },
     {
       "id": "wz-eras-de-plugin",
@@ -87,7 +89,9 @@
           "name": "Epoche – Germania",
           "description": "Suddivisione dettagliata in epoche e periodi secondo NEM 806 D: anni e caratteristiche."
         }
-      }
+      },
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
     },
     {
       "id": "wz-eras-pl-plugin",
@@ -131,7 +135,9 @@
           "name": "Epoche – Polonia",
           "description": "Suddivisione dettagliata in epoche e periodi secondo NEM 825 PL: anni e caratteristiche."
         }
-      }
+      },
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
     },
     {
       "id": "wz-eras-it-plugin",
@@ -175,7 +181,9 @@
           "name": "Epoche – Italia",
           "description": "Suddivisione dettagliata in epoche e periodi secondo NEM 814 I: anni e caratteristiche."
         }
-      }
+      },
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
     },
     {
       "id": "wz-fremo-plugin",
@@ -219,7 +227,9 @@
           "name": "FREMO",
           "description": "Schede dei veicoli per gli incontri FREMO: schede di locomotiva, carrozza e carro merci, scheda d’inventario ed etichetta FRED. Compilate con i dati del veicolo, con anteprima e stampa."
         }
-      }
+      },
+      "added": "2026-12-04",
+      "updated": "2026-12-09"
     },
     {
       "id": "wz-gallery-plugin",
@@ -263,7 +273,9 @@
           "name": "Galleria",
           "description": "Foto dei veicoli: aggiunta, ordine, eliminazione, anteprima e foto predefinita. File nella cartella del progetto files/wz-gallery-plugin."
         }
-      }
+      },
+      "added": "2026-12-04",
+      "updated": "2026-12-09"
     },
     {
       "id": "wz-malatura-plugin",
@@ -307,7 +319,55 @@
           "name": "Livrea",
           "description": "Livree del materiale rotabile: colori delle parti del veicolo dalla mazzetta RAL Classic o personalizzati, colori per modellismo, descrizione formattata, scritte, decalcomanie, invecchiamento, fonti e foto."
         }
-      }
+      },
+      "added": "2026-12-08",
+      "updated": "2026-12-09"
+    },
+    {
+      "id": "wz-usage-plugin",
+      "repo": "Systems4Trains/railstock-plugin-usage",
+      "version": "0.2.0",
+      "name": "Okresy użytkowania",
+      "minAppVersion": "0.0.1",
+      "description": "Kiedy pojazd był użytkowany: okresy z latami i/lub epokami, przewoźnikiem i uwagami. Zakładka obok „Podstawowych informacji”, kolumna i filtr listy.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Okresy użytkowania",
+          "description": "Kiedy pojazd był użytkowany: okresy z latami i/lub epokami, przewoźnikiem i uwagami. Zakładka obok „Podstawowych informacji”, kolumna i filtr listy."
+        },
+        "en": {
+          "name": "Usage periods",
+          "description": "When the vehicle was used: periods with years and/or eras, operator and notes. A tab next to “Basic information”, a list column and a filter."
+        },
+        "de": {
+          "name": "Einsatzzeiten",
+          "description": "Wann das Fahrzeug im Einsatz war: Zeiträume mit Jahren und/oder Epochen, Betreiber und Bemerkungen. Ein Reiter neben „Grundinformationen“, Listenspalte und Filter."
+        },
+        "fr": {
+          "name": "Périodes d’utilisation",
+          "description": "Quand le véhicule a été utilisé : périodes avec années et/ou époques, exploitant et remarques. Un onglet à côté de « Informations de base », une colonne et un filtre de la liste."
+        },
+        "cs": {
+          "name": "Období provozu",
+          "description": "Kdy bylo vozidlo v provozu: období s roky a/nebo epochami, dopravcem a poznámkami. Záložka vedle „Základních informací“, sloupec a filtr seznamu."
+        },
+        "sk": {
+          "name": "Obdobia prevádzky",
+          "description": "Kedy bolo vozidlo v prevádzke: obdobia s rokmi a/alebo epochami, dopravcom a poznámkami. Záložka vedľa „Základných informácií“, stĺpec a filter zoznamu."
+        },
+        "hu": {
+          "name": "Üzemeltetési időszakok",
+          "description": "Mikor használták a járművet: időszakok évekkel és/vagy korszakokkal, üzemeltetővel és megjegyzésekkel. Lap az „Alapadatok” mellett, listaoszlop és szűrő."
+        },
+        "it": {
+          "name": "Periodi di esercizio",
+          "description": "Quando il rotabile è stato in servizio: periodi con anni e/o epoche, operatore e note. Una scheda accanto a «Informazioni di base», una colonna e un filtro dell’elenco."
+        }
+      },
+      "added": "2026-12-12",
+      "updated": "2026-12-12"
     },
     {
       "id": "wz-railway-operators-de-plugin",
@@ -351,7 +411,9 @@
           "name": "Operatori ferroviari – Germania",
           "description": "Amministrazioni e operatori ferroviari, statali, privati e storici, con il logo nel campo “Amministrazione / impresa”."
         }
-      }
+      },
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
     },
     {
       "id": "wz-railway-operators-pl-plugin",
@@ -395,7 +457,9 @@
           "name": "Operatori ferroviari – Polonia",
           "description": "Amministrazioni e operatori ferroviari, statali, privati e storici, con il logo nel campo “Amministrazione / impresa”."
         }
-      }
+      },
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
     },
     {
       "id": "wz-railway-operators-it-plugin",
@@ -439,7 +503,9 @@
           "name": "Operatori ferroviari – Italia",
           "description": "Amministrazioni e operatori ferroviari, statali, privati e storici, con il logo nel campo “Amministrazione / impresa”."
         }
-      }
+      },
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
     },
     {
       "id": "wz-rfid-plugin",
@@ -473,7 +539,9 @@
           "name": "RFID",
           "description": "Tag RFID degli oggetti: più tag per carro o locomotiva, con una nota (ad es. anteriore, posteriore)."
         }
-      }
+      },
+      "added": "2026-12-08",
+      "updated": "2026-12-09"
     },
     {
       "id": "wz-train-set-plugin",
@@ -517,7 +585,9 @@
           "name": "Composizioni",
           "description": "Composizioni dei treni: aggiunta di un veicolo a una o più composizioni e alle loro varianti, ordine nel treno e anteprima con le foto dei veicoli."
         }
-      }
+      },
+      "added": "2026-12-08",
+      "updated": "2026-12-10"
     },
     {
       "id": "wz-wagon-plugin",
@@ -537,7 +607,9 @@
           "name": "vagonWEB",
           "description": "Train formations and coaches from vagonweb.cz: finding a train, matching vehicles of the collection to its formation (and making a train set of it) and completing a vehicle's data."
         }
-      }
+      },
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
     },
     {
       "id": "wz-events-plugin",
