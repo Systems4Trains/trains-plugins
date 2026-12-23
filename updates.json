@@ -1,11 +1,11 @@
 {
-  "version": "0.0.10",
-  "notes": "RP25",
-  "pub_date": "2026-12-12T00:43:51Z",
+  "version": "0.0.11",
+  "notes": "Zarządzanie włascicielami",
+  "pub_date": "2026-12-23T20:36:04Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURDBoemVtaGlyVnRpZ3UyNXlSSU1MeEpWQWNmdjZLRVl3eHY0VTBsTUpNQ0poaTIxZjY0NEczY3V1Uzc4QWw3TnREOCtVN1R4RW1WaUJ6R0hudXFqUGVwcGZWeHBubndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM2MjExCWZpbGU6VHJhaW5zIEludmVudG9yeV8wLjAuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMC4xMApVT0hTWkY3MHB3cDF4ajk2cUxBQXJtajYzSGpBSWNyQWR4ZXJOZ2VzRDkrczlGU2w2N3ZiR2JHcUhURkRaNWN4bVBITjRvUG5XaHRiL1RXdEhxR2JBUT09Cg==",
-      "url": "https://github.com/Systems4Trains/trains-plugins/releases/download/app-v0.0.10/Trains-Inventory_0.0.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURDBoemVtaGlyVmpBY29GNDdpaVkzOUkzQ0dxRjdRRk5UZ3M4VXpYV0tMOWZsaVNYRWN5N1dzSEtDbGNvaWorMXBsMDFFbUJkUXljV1o1Vk5CemxhOUVBcXZpdkRwWGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU4MTE0CWZpbGU6VHJhaW5zIEludmVudG9yeV8wLjAuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMC4xMQp1MTljTXVBRVRZa1laSHRrcndDa2lBVHRuVHJ2M21RdGZBYTU4VnpRU3RZZDRjK0c3ZVN5aXV4ZzFiclVGZXg3MFUrMDFaKzRwcW9MREpwTEFheE1EQT09Cg==",
+      "url": "https://github.com/Systems4Trains/trains-plugins/releases/download/app-v0.0.11/Trains-Inventory_0.0.11_x64-setup.exe"
     }
   }
 }

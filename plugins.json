@@ -278,6 +278,52 @@
       "updated": "2026-12-09"
     },
     {
+      "id": "wz-service-plugin",
+      "repo": "Systems4Trains/railstock-plugin-service",
+      "version": "0.1.0",
+      "name": "Karta serwisowa",
+      "minAppVersion": "0.0.1",
+      "description": "Historia serwisowania obiektu: naprawy, konserwacje, wymiany dekodera, modyfikacje. Data, wykonawca, opis, części, zdjęcia i raport do druku lub PDF.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Karta serwisowa",
+          "description": "Historia serwisowania obiektu: naprawy, konserwacje, wymiany dekodera, modyfikacje. Data, wykonawca, opis, części, zdjęcia i raport do druku lub PDF."
+        },
+        "en": {
+          "name": "Service record",
+          "description": "Service history of an object: repairs, maintenance, decoder swaps, modifications. Date, performed by, description, parts, photos and a report to print or save as PDF."
+        },
+        "de": {
+          "name": "Wartungsheft",
+          "description": "Wartungshistorie eines Objekts: Reparaturen, Pflege, Decodertausch, Umbauten. Datum, Ausführender, Beschreibung, Teile, Fotos und Bericht zum Drucken oder als PDF."
+        },
+        "fr": {
+          "name": "Carnet d’entretien",
+          "description": "Historique d’entretien d’un objet : réparations, entretien, changements de décodeur, modifications. Date, intervenant, description, pièces, photos et rapport à imprimer ou en PDF."
+        },
+        "cs": {
+          "name": "Servisní karta",
+          "description": "Servisní historie objektu: opravy, údržba, výměny dekodéru, úpravy. Datum, kdo provedl, popis, díly, fotky a protokol k tisku nebo do PDF."
+        },
+        "sk": {
+          "name": "Servisná karta",
+          "description": "Servisná história objektu: opravy, údržba, výmeny dekodéra, úpravy. Dátum, kto vykonal, popis, diely, fotky a protokol na tlač alebo do PDF."
+        },
+        "hu": {
+          "name": "Szervizkönyv",
+          "description": "Az objektum szerviztörténete: javítások, karbantartások, dekódercserék, átalakítások. Dátum, végrehajtó, leírás, alkatrészek, fotók és nyomtatható vagy PDF jegyzőkönyv."
+        },
+        "it": {
+          "name": "Libretto di manutenzione",
+          "description": "Storia della manutenzione di un oggetto: riparazioni, manutenzioni, sostituzioni del decoder, modifiche. Data, esecutore, descrizione, ricambi, foto e rapporto da stampare o in PDF."
+        }
+      },
+      "added": "2026-12-23",
+      "updated": "2026-12-23"
+    },
+    {
       "id": "wz-malatura-plugin",
       "repo": "Systems4Trains/railstock-plugin-malatura",
       "version": "0.2.0",
