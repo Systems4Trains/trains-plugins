@@ -232,6 +232,52 @@
       "updated": "2026-12-09"
     },
     {
+      "id": "wz-fremo-excel-import-plugin",
+      "repo": "Systems4Trains/railstock-plugin-fremo-excel-import",
+      "version": "0.1.0",
+      "name": "FREMO – import z Excela",
+      "minAppVersion": "0.0.1",
+      "description": "Importuje tabor z arkuszy Excela z kartami FREMO (.xls): wagony towarowe, osobowe i lokomotywy, ze zdjęciami, właścicielem i danymi kart. Z podglądem i pomijaniem powtórzeń.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "FREMO – import z Excela",
+          "description": "Importuje tabor z arkuszy Excela z kartami FREMO (.xls): wagony towarowe, osobowe i lokomotywy, ze zdjęciami, właścicielem i danymi kart. Z podglądem i pomijaniem powtórzeń."
+        },
+        "en": {
+          "name": "FREMO – Excel import",
+          "description": "Imports vehicles from Excel workbooks with FREMO cards (.xls): freight and passenger wagons and locomotives, with photos, the owner and card data. Shows a preview and skips repeated ones."
+        },
+        "de": {
+          "name": "FREMO – Excel-Import",
+          "description": "Importiert Fahrzeuge aus Excel-Arbeitsmappen mit FREMO-Karten (.xls): Güterwagen, Reisezugwagen und Triebfahrzeuge, mit Fotos, Besitzer und Kartendaten. Mit Vorschau, Doppelte werden übersprungen."
+        },
+        "fr": {
+          "name": "FREMO – import Excel",
+          "description": "Importe le matériel depuis des classeurs Excel de fiches FREMO (.xls) : wagons, voitures et locomotives, avec photos, propriétaire et données des fiches. Avec aperçu, sans les doublons."
+        },
+        "cs": {
+          "name": "FREMO – import z Excelu",
+          "description": "Importuje vozidla ze sešitů Excelu s kartami FREMO (.xls): nákladní a osobní vozy i lokomotivy, s fotkami, vlastníkem a údaji karet. S náhledem a vynecháním opakovaných."
+        },
+        "sk": {
+          "name": "FREMO – import z Excelu",
+          "description": "Importuje vozidlá zo zošitov Excelu s kartami FREMO (.xls): nákladné a osobné vozne aj lokomotívy, s fotkami, vlastníkom a údajmi kariet. S náhľadom a vynechaním opakovaných."
+        },
+        "hu": {
+          "name": "FREMO – importálás Excelből",
+          "description": "Járműveket importál FREMO-kártyák Excel-munkafüzeteiből (.xls): teher- és személykocsik, mozdonyok, fényképekkel, tulajdonossal és kártyaadatokkal. Előnézettel, az ismétlődők kihagyásával."
+        },
+        "it": {
+          "name": "FREMO – importazione da Excel",
+          "description": "Importa veicoli da cartelle di lavoro Excel con schede FREMO (.xls): carri merci, carrozze e locomotive, con foto, proprietario e dati delle schede. Con anteprima, senza i ripetuti."
+        }
+      },
+      "added": "2026-12-23",
+      "updated": "2026-12-23"
+    },
+    {
       "id": "wz-gallery-plugin",
       "repo": "Systems4Trains/railstock-plugin-gallery",
       "version": "0.1.0",
