@@ -1,11 +1,11 @@
 {
-  "version": "0.0.12",
-  "notes": "Mozna juz instalowac import excela",
-  "pub_date": "2026-12-23T22:10:25Z",
+  "version": "0.0.13",
+  "notes": "Od teraz mozna importowac poprostu excele",
+  "pub_date": "2026-12-24T15:28:49Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURDBoemVtaGlyVnZxZVo1aEt5d3Nrb0VHZThZbGFxVlo4MXlpb1B6TTdCb3crMVUzQVVuRnFrUmpjMUdkaGtFM2FucDJpWTI4Rlo5TXMvM2V3QjFBeUZjckF1Ti9XMHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYzNzk3CWZpbGU6VHJhaW5zIEludmVudG9yeV8wLjAuMTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMC4xMgpEM3Z0OUZIbEpDNkZYeVlheERuVFV2Q3ZoNnRrd2V0ZFdxSHU4blE2TVZWT0tYby84T1pIU3ZJMUpwdkU5N0ZTU3ZMSGdDR1lZSGo1YmR4RXplM3NCQT09Cg==",
-      "url": "https://github.com/Systems4Trains/trains-plugins/releases/download/app-v0.0.12/Trains-Inventory_0.0.12_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURDBoemVtaGlyVnNFOXl6cmJ4aVJ5Q1BkZ3JHNk9lRFdCb3NsdGd3VGFXbS9DcjBML3VVNHRSWnlqL0tlMG5YUGNBdEF1akdWeEoxS0VSUHZyN05iNWhoMkJjdkJhL1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTI2MTAxCWZpbGU6VHJhaW5zIEludmVudG9yeV8wLjAuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMC4xMwpFdXhDSnRtcldjQmViWGprbm5yWDdTL0pUR1ZCZHMwSUhmMHJsZjFIWlVBbDNPUEc1OHNyRlJZQ3VoczZwa0pKV0xNMlNmVE5PZjBGVzZlU2IxeXJCdz09Cg==",
+      "url": "https://github.com/Systems4Trains/trains-plugins/releases/download/app-v0.0.13/Trains-Inventory_0.0.13_x64-setup.exe"
     }
   }
 }

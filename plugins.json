@@ -188,7 +188,7 @@
     {
       "id": "wz-fremo-plugin",
       "repo": "Systems4Trains/railstock-plugin-fremo",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "name": "FREMO",
       "minAppVersion": "0.0.1",
       "description": "Vehicle cards for FREMO meetings: locomotive, passenger and freight wagon cards, the inventory card and the FRED label. Filled from the vehicle’s data, with a preview and printing.",
@@ -229,7 +229,7 @@
         }
       },
       "added": "2026-12-04",
-      "updated": "2026-12-09"
+      "updated": "2026-12-24"
     },
     {
       "id": "wz-fremo-excel-import-plugin",
@@ -322,6 +322,52 @@
       },
       "added": "2026-12-04",
       "updated": "2026-12-09"
+    },
+    {
+      "id": "wz-excel-import-plugin",
+      "repo": "Systems4Trains/railstock-plugin-excel-import",
+      "version": "0.2.0",
+      "name": "Import z Excela",
+      "minAppVersion": "0.0.1",
+      "description": "Importuje tabor z dowolnej tabeli Excela lub CSV (.xlsx, .xls, .csv). Rozpoznaje kolumny, pozwala dopasować je do pól programu, pokazuje podgląd, a przy pojazdach, które już są w bazie, proponuje aktualizację. Z wtyczką FREMO importuje też dane kart.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Import z Excela",
+          "description": "Importuje tabor z dowolnej tabeli Excela lub CSV (.xlsx, .xls, .csv). Rozpoznaje kolumny, pozwala dopasować je do pól programu, pokazuje podgląd, a przy pojazdach, które już są w bazie, proponuje aktualizację. Z wtyczką FREMO importuje też dane kart."
+        },
+        "en": {
+          "name": "Excel import",
+          "description": "Imports vehicles from any Excel or CSV table (.xlsx, .xls, .csv). Recognises the columns, lets you match them to the app’s fields, shows a preview and offers to update vehicles already there. With the FREMO plugin it imports card data too."
+        },
+        "de": {
+          "name": "Excel-Import",
+          "description": "Importiert Fahrzeuge aus beliebigen Excel- oder CSV-Tabellen (.xlsx, .xls, .csv). Erkennt die Spalten, ordnet sie den Feldern des Programms zu, zeigt eine Vorschau und bietet an, vorhandene Fahrzeuge zu aktualisieren. Mit dem Plugin FREMO importiert es auch Kartendaten."
+        },
+        "fr": {
+          "name": "Import Excel",
+          "description": "Importe le matériel depuis n’importe quel tableau Excel ou CSV (.xlsx, .xls, .csv). Reconnaît les colonnes, permet de les associer aux champs du programme, montre un aperçu et propose de mettre à jour les véhicules déjà présents. Avec le plugin FREMO, importe aussi les données des fiches."
+        },
+        "cs": {
+          "name": "Import z Excelu",
+          "description": "Importuje vozidla z libovolné tabulky Excelu nebo CSV (.xlsx, .xls, .csv). Rozpozná sloupce, umožní je přiřadit k polím programu, ukáže náhled a u vozidel, která už v databázi jsou, nabídne aktualizaci. S pluginem FREMO importuje i údaje karet."
+        },
+        "sk": {
+          "name": "Import z Excelu",
+          "description": "Importuje vozidlá z ľubovoľnej tabuľky Excelu alebo CSV (.xlsx, .xls, .csv). Rozpozná stĺpce, umožní ich priradiť k poliam programu, ukáže náhľad a pri vozidlách, ktoré už v databáze sú, ponúkne aktualizáciu. S pluginom FREMO importuje aj údaje kariet."
+        },
+        "hu": {
+          "name": "Excel-import",
+          "description": "Járműveket importál bármilyen Excel- vagy CSV-táblázatból (.xlsx, .xls, .csv). Felismeri az oszlopokat, a program mezőihez párosíthatók, előnézetet mutat, és felajánlja a már meglévő járművek frissítését. A FREMO bővítménnyel a kártyaadatokat is importálja."
+        },
+        "it": {
+          "name": "Importazione da Excel",
+          "description": "Importa veicoli da qualsiasi tabella Excel o CSV (.xlsx, .xls, .csv). Riconosce le colonne, permette di abbinarle ai campi del programma, mostra un’anteprima e propone di aggiornare i veicoli già presenti. Con il plugin FREMO importa anche i dati delle schede."
+        }
+      },
+      "added": "2026-12-24",
+      "updated": "2026-12-24"
     },
     {
       "id": "wz-service-plugin",
