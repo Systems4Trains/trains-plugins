@@ -4,7 +4,7 @@
     {
       "id": "wz-decoders-plugin",
       "repo": "Systems4Trains/railstock-plugin-decoders",
-      "version": "0.2.0",
+      "version": "0.3.1",
       "name": "Dekodery",
       "minAppVersion": "0.0.1",
       "description": "Dekodery zamontowane w taborze (ESU, ZIMO i inne): model, adres, złącze, projekt dźwiękowy oraz klawisze funkcyjne F0–F68 pokazane jako pulpit, z wczytywaniem tabeli funkcji ze strony projektu.",
@@ -45,12 +45,12 @@
         }
       },
       "added": "2026-12-08",
-      "updated": "2026-12-09"
+      "updated": "2026-12-30"
     },
     {
       "id": "wz-eras-de-plugin",
       "repo": "Systems4Trains/railstock-plugin-eras-de",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "name": "Epoki – Niemcy",
       "minAppVersion": "0.0.1",
       "description": "Szczegółowy podział na epoki i okresy modelarskie według normy NEM 806 D: lata i to, co je wyróżnia.",
@@ -91,12 +91,12 @@
         }
       },
       "added": "2026-12-10",
-      "updated": "2026-12-10"
+      "updated": "2026-12-30"
     },
     {
       "id": "wz-eras-pl-plugin",
       "repo": "Systems4Trains/railstock-plugin-eras-pl",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "name": "Epoki – Polska",
       "minAppVersion": "0.0.1",
       "description": "Szczegółowy podział na epoki i okresy modelarskie według normy NEM 825 PL: lata i to, co je wyróżnia.",
@@ -137,12 +137,12 @@
         }
       },
       "added": "2026-12-10",
-      "updated": "2026-12-10"
+      "updated": "2026-12-30"
     },
     {
       "id": "wz-eras-it-plugin",
       "repo": "Systems4Trains/railstock-plugin-eras-it",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "name": "Epoki – Włochy",
       "minAppVersion": "0.0.1",
       "description": "Szczegółowy podział na epoki i okresy modelarskie według normy NEM 814 I: lata i to, co je wyróżnia.",
@@ -183,12 +183,12 @@
         }
       },
       "added": "2026-12-10",
-      "updated": "2026-12-10"
+      "updated": "2026-12-30"
     },
     {
       "id": "wz-fremo-plugin",
       "repo": "Systems4Trains/railstock-plugin-fremo",
-      "version": "0.3.0",
+      "version": "0.4.1",
       "name": "FREMO",
       "minAppVersion": "0.0.1",
       "description": "Vehicle cards for FREMO meetings: locomotive, passenger and freight wagon cards, the inventory card and the FRED label. Filled from the vehicle’s data, with a preview and printing.",
@@ -229,12 +229,12 @@
         }
       },
       "added": "2026-12-04",
-      "updated": "2026-12-24"
+      "updated": "2026-12-30"
     },
     {
       "id": "wz-fremo-excel-import-plugin",
       "repo": "Systems4Trains/railstock-plugin-fremo-excel-import",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "name": "FREMO – import z Excela",
       "minAppVersion": "0.0.1",
       "description": "Importuje tabor z arkuszy Excela z kartami FREMO (.xls): wagony towarowe, osobowe i lokomotywy, ze zdjęciami, właścicielem i danymi kart. Z podglądem i pomijaniem powtórzeń.",
@@ -275,12 +275,12 @@
         }
       },
       "added": "2026-12-23",
-      "updated": "2026-12-23"
+      "updated": "2026-12-30"
     },
     {
       "id": "wz-gallery-plugin",
       "repo": "Systems4Trains/railstock-plugin-gallery",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "name": "Galeria",
       "minAppVersion": "0.0.1",
       "description": "Zdjęcia wagonów: dodawanie, kolejność, usuwanie, podgląd i zdjęcie domyślne. Pliki w folderze projektu files/wz-gallery-plugin.",
@@ -321,58 +321,58 @@
         }
       },
       "added": "2026-12-04",
-      "updated": "2026-12-09"
+      "updated": "2026-12-30"
     },
     {
       "id": "wz-excel-import-plugin",
       "repo": "Systems4Trains/railstock-plugin-excel-import",
-      "version": "0.2.0",
+      "version": "0.4.1",
       "name": "Import z Excela",
       "minAppVersion": "0.0.1",
-      "description": "Importuje tabor z dowolnej tabeli Excela lub CSV (.xlsx, .xls, .csv). Rozpoznaje kolumny, pozwala dopasować je do pól programu, pokazuje podgląd, a przy pojazdach, które już są w bazie, proponuje aktualizację. Z wtyczką FREMO importuje też dane kart.",
+      "description": "Importuje tabor z dowolnej tabeli Excela lub CSV (.xlsx, .xls, .csv). Rozpoznaje kolumny, pozwala dopasować je do pól programu, pokazuje podgląd, a przy pojazdach, które już są w bazie, proponuje aktualizację. Wypełnia też dane włączonych wtyczek: dekodery, malaturę, serwis, RFID, okresy użytkowania i karty FREMO.",
       "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
       "authorUrl": "https://github.com/wzygmunt",
       "i18n": {
         "pl": {
           "name": "Import z Excela",
-          "description": "Importuje tabor z dowolnej tabeli Excela lub CSV (.xlsx, .xls, .csv). Rozpoznaje kolumny, pozwala dopasować je do pól programu, pokazuje podgląd, a przy pojazdach, które już są w bazie, proponuje aktualizację. Z wtyczką FREMO importuje też dane kart."
+          "description": "Importuje tabor z dowolnej tabeli Excela lub CSV (.xlsx, .xls, .csv). Rozpoznaje kolumny, pozwala dopasować je do pól programu, pokazuje podgląd, a przy pojazdach, które już są w bazie, proponuje aktualizację. Wypełnia też dane włączonych wtyczek: dekodery, malaturę, serwis, RFID, okresy użytkowania i karty FREMO."
         },
         "en": {
           "name": "Excel import",
-          "description": "Imports vehicles from any Excel or CSV table (.xlsx, .xls, .csv). Recognises the columns, lets you match them to the app’s fields, shows a preview and offers to update vehicles already there. With the FREMO plugin it imports card data too."
+          "description": "Imports vehicles from any Excel or CSV table (.xlsx, .xls, .csv). Recognises the columns, lets you match them to the app’s fields, shows a preview and offers to update vehicles already there. It also fills the data of plugins that are on: decoders, livery, service, RFID, usage periods and FREMO cards."
         },
         "de": {
           "name": "Excel-Import",
-          "description": "Importiert Fahrzeuge aus beliebigen Excel- oder CSV-Tabellen (.xlsx, .xls, .csv). Erkennt die Spalten, ordnet sie den Feldern des Programms zu, zeigt eine Vorschau und bietet an, vorhandene Fahrzeuge zu aktualisieren. Mit dem Plugin FREMO importiert es auch Kartendaten."
+          "description": "Importiert Fahrzeuge aus beliebigen Excel- oder CSV-Tabellen (.xlsx, .xls, .csv). Erkennt die Spalten, ordnet sie den Feldern des Programms zu, zeigt eine Vorschau und bietet an, vorhandene Fahrzeuge zu aktualisieren. Füllt auch die Daten eingeschalteter Plugins: Decoder, Lackierung, Wartung, RFID, Einsatzzeiten und FREMO-Karten."
         },
         "fr": {
           "name": "Import Excel",
-          "description": "Importe le matériel depuis n’importe quel tableau Excel ou CSV (.xlsx, .xls, .csv). Reconnaît les colonnes, permet de les associer aux champs du programme, montre un aperçu et propose de mettre à jour les véhicules déjà présents. Avec le plugin FREMO, importe aussi les données des fiches."
+          "description": "Importe le matériel depuis n’importe quel tableau Excel ou CSV (.xlsx, .xls, .csv). Reconnaît les colonnes, permet de les associer aux champs du programme, montre un aperçu et propose de mettre à jour les véhicules déjà présents. Remplit aussi les données des plugins activés : décodeurs, livrée, entretien, RFID, périodes d’utilisation et fiches FREMO."
         },
         "cs": {
           "name": "Import z Excelu",
-          "description": "Importuje vozidla z libovolné tabulky Excelu nebo CSV (.xlsx, .xls, .csv). Rozpozná sloupce, umožní je přiřadit k polím programu, ukáže náhled a u vozidel, která už v databázi jsou, nabídne aktualizaci. S pluginem FREMO importuje i údaje karet."
+          "description": "Importuje vozidla z libovolné tabulky Excelu nebo CSV (.xlsx, .xls, .csv). Rozpozná sloupce, umožní je přiřadit k polím programu, ukáže náhled a u vozidel, která už v databázi jsou, nabídne aktualizaci. Vyplní i data zapnutých pluginů: dekodéry, nátěr, servis, RFID, období provozu a karty FREMO."
         },
         "sk": {
           "name": "Import z Excelu",
-          "description": "Importuje vozidlá z ľubovoľnej tabuľky Excelu alebo CSV (.xlsx, .xls, .csv). Rozpozná stĺpce, umožní ich priradiť k poliam programu, ukáže náhľad a pri vozidlách, ktoré už v databáze sú, ponúkne aktualizáciu. S pluginom FREMO importuje aj údaje kariet."
+          "description": "Importuje vozidlá z ľubovoľnej tabuľky Excelu alebo CSV (.xlsx, .xls, .csv). Rozpozná stĺpce, umožní ich priradiť k poliam programu, ukáže náhľad a pri vozidlách, ktoré už v databáze sú, ponúkne aktualizáciu. Vyplní aj údaje zapnutých pluginov: dekodéry, náter, servis, RFID, obdobia prevádzky a karty FREMO."
         },
         "hu": {
           "name": "Excel-import",
-          "description": "Járműveket importál bármilyen Excel- vagy CSV-táblázatból (.xlsx, .xls, .csv). Felismeri az oszlopokat, a program mezőihez párosíthatók, előnézetet mutat, és felajánlja a már meglévő járművek frissítését. A FREMO bővítménnyel a kártyaadatokat is importálja."
+          "description": "Járműveket importál bármilyen Excel- vagy CSV-táblázatból (.xlsx, .xls, .csv). Felismeri az oszlopokat, a program mezőihez párosíthatók, előnézetet mutat, és felajánlja a már meglévő járművek frissítését. A bekapcsolt bővítmények adatait is kitölti: dekóderek, festés, szerviz, RFID, üzemeltetési időszakok és FREMO-kártyák."
         },
         "it": {
           "name": "Importazione da Excel",
-          "description": "Importa veicoli da qualsiasi tabella Excel o CSV (.xlsx, .xls, .csv). Riconosce le colonne, permette di abbinarle ai campi del programma, mostra un’anteprima e propone di aggiornare i veicoli già presenti. Con il plugin FREMO importa anche i dati delle schede."
+          "description": "Importa veicoli da qualsiasi tabella Excel o CSV (.xlsx, .xls, .csv). Riconosce le colonne, permette di abbinarle ai campi del programma, mostra un’anteprima e propone di aggiornare i veicoli già presenti. Compila anche i dati dei plugin attivi: decoder, livrea, manutenzione, RFID, periodi di esercizio e schede FREMO."
         }
       },
       "added": "2026-12-24",
-      "updated": "2026-12-24"
+      "updated": "2026-12-30"
     },
     {
       "id": "wz-service-plugin",
       "repo": "Systems4Trains/railstock-plugin-service",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "name": "Karta serwisowa",
       "minAppVersion": "0.0.1",
       "description": "Historia serwisowania obiektu: naprawy, konserwacje, wymiany dekodera, modyfikacje. Data, wykonawca, opis, części, zdjęcia i raport do druku lub PDF.",
@@ -413,12 +413,12 @@
         }
       },
       "added": "2026-12-23",
-      "updated": "2026-12-23"
+      "updated": "2026-12-30"
     },
     {
       "id": "wz-malatura-plugin",
       "repo": "Systems4Trains/railstock-plugin-malatura",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "name": "Malatura",
       "minAppVersion": "0.0.1",
       "description": "Opis malowania taboru: kolory części pojazdu z wzornika RAL Classic lub własne, farby modelarskie, opis z formatowaniem, oznaczenia, kalkomanie, patynowanie, źródła i zdjęcia malowania (oryginał, model, detale, schemat) pokazywane na górze zakładki.",
@@ -459,12 +459,12 @@
         }
       },
       "added": "2026-12-08",
-      "updated": "2026-12-09"
+      "updated": "2026-12-30"
     },
     {
       "id": "wz-usage-plugin",
       "repo": "Systems4Trains/railstock-plugin-usage",
-      "version": "0.2.0",
+      "version": "0.5.0",
       "name": "Okresy użytkowania",
       "minAppVersion": "0.0.1",
       "description": "Kiedy pojazd był użytkowany: okresy z latami i/lub epokami, przewoźnikiem i uwagami. Zakładka obok „Podstawowych informacji”, kolumna i filtr listy.",
@@ -505,7 +505,7 @@
         }
       },
       "added": "2026-12-12",
-      "updated": "2026-12-12"
+      "updated": "2026-12-30"
     },
     {
       "id": "wz-railway-operators-de-plugin",
@@ -648,7 +648,7 @@
     {
       "id": "wz-rfid-plugin",
       "repo": "Systems4Trains/railstock-plugin-rfid",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "name": "RFID",
       "minAppVersion": "0.0.1",
       "description": "Tagi RFID obiektów: wiele tagów na wagon lub lokomotywę, z opisem (np. przód, tył).",
@@ -679,12 +679,12 @@
         }
       },
       "added": "2026-12-08",
-      "updated": "2026-12-09"
+      "updated": "2026-12-30"
     },
     {
       "id": "wz-train-set-plugin",
       "repo": "Systems4Trains/railstock-plugin-train-set",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "name": "Składy",
       "minAppVersion": "0.0.1",
       "description": "Składy pociągów: dodawanie pojazdu do jednego lub wielu składów i ich wariantów (inna lokomotywa, inny odcinek trasy), kolejność w składzie i podgląd składu ze zdjęciami pojazdów.",
@@ -725,12 +725,12 @@
         }
       },
       "added": "2026-12-08",
-      "updated": "2026-12-10"
+      "updated": "2026-12-30"
     },
     {
       "id": "wz-wagon-plugin",
       "repo": "Systems4Trains/railstock-plugin-wagon",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "name": "vagonWEB",
       "minAppVersion": "0.0.1",
       "description": "Zestawienia pociągów i wagony z vagonweb.cz: wyszukiwanie pociągu, dobieranie pojazdów z kolekcji do jego zestawienia (z utworzeniem składu) i uzupełnianie danych pojazdu (seria, typ, numer UIC, przewoźnik).",
@@ -747,12 +747,12 @@
         }
       },
       "added": "2026-12-10",
-      "updated": "2026-12-10"
+      "updated": "2026-12-30"
     },
     {
       "id": "wz-events-plugin",
       "repo": "Systems4Trains/railstock-plugin-events",
-      "version": "0.1.1",
+      "version": "0.3.1",
       "name": "Wydarzenia",
       "minAppVersion": "0.0.1",
       "description": "Wydarzenia modelarskie (FREMO, wystawy, giełdy…) z listą zabranego taboru i zgłoszeniem dla organizatora (CSV, JSON, wydruk) z wyborem każdego pola.",
@@ -793,7 +793,7 @@
         }
       },
       "added": "2026-12-10",
-      "updated": "2026-12-10"
+      "updated": "2026-12-30"
     }
   ]
 }
