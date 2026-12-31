@@ -4,48 +4,48 @@
     {
       "id": "wz-decoders-plugin",
       "repo": "Systems4Trains/railstock-plugin-decoders",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "name": "Dekodery",
       "minAppVersion": "0.0.1",
-      "description": "Dekodery zamontowane w taborze (ESU, ZIMO i inne): model, adres, złącze, projekt dźwiękowy oraz klawisze funkcyjne F0–F68 pokazane jako pulpit, z wczytywaniem tabeli funkcji ze strony projektu.",
+      "description": "Dekodery zamontowane w taborze (ESU, ZIMO i inne): model, adres, złącze, projekt dźwiękowy oraz klawisze funkcyjne F0–F68 pokazane jako pulpit, z wczytywaniem tabeli funkcji ze strony projektu. Ustawienia dekodera (CV) z plików LokProgrammera, ZIMO, JMRI i CSV objaśnione zwykłymi słowami.",
       "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
       "authorUrl": "https://github.com/wzygmunt",
       "i18n": {
         "pl": {
           "name": "Dekodery",
-          "description": "Dekodery zamontowane w taborze (ESU, ZIMO i inne): model, adres, złącze, projekt dźwiękowy oraz klawisze funkcyjne pokazane jako pulpit, z wczytywaniem tabeli funkcji ze strony projektu."
+          "description": "Dekodery zamontowane w taborze (ESU, ZIMO i inne): model, adres, złącze, projekt dźwiękowy oraz klawisze funkcyjne pokazane jako pulpit, z wczytywaniem tabeli funkcji ze strony projektu. Ustawienia dekodera (CV) z plików LokProgrammera, ZIMO, JMRI i CSV objaśnione zwykłymi słowami."
         },
         "en": {
           "name": "Decoders",
-          "description": "Decoders fitted in the rolling stock (ESU, ZIMO and others): model, address, interface, sound project and function keys shown as a keypad, with function tables loaded from the project’s page."
+          "description": "Decoders fitted in the rolling stock (ESU, ZIMO and others): model, address, interface, sound project and function keys shown as a keypad, with function tables loaded from the project’s page. Decoder settings (CVs) from LokProgrammer, ZIMO, JMRI and CSV files explained in plain words."
         },
         "de": {
           "name": "Decoder",
-          "description": "In Fahrzeuge eingebaute Decoder (ESU, ZIMO und andere): Modell, Adresse, Schnittstelle, Soundprojekt und Funktionstasten als Tastenfeld, mit Import der Funktionstabelle von der Projektseite."
+          "description": "In Fahrzeuge eingebaute Decoder (ESU, ZIMO und andere): Modell, Adresse, Schnittstelle, Soundprojekt und Funktionstasten als Tastenfeld, mit Import der Funktionstabelle von der Projektseite. Decodereinstellungen (CVs) aus LokProgrammer-, ZIMO-, JMRI- und CSV-Dateien in einfachen Worten erklärt."
         },
         "fr": {
           "name": "Décodeurs",
-          "description": "Décodeurs montés dans le matériel roulant (ESU, ZIMO et autres) : modèle, adresse, interface, projet sonore et touches de fonction en pupitre, avec import de la table des fonctions depuis la page du projet."
+          "description": "Décodeurs montés dans le matériel roulant (ESU, ZIMO et autres) : modèle, adresse, interface, projet sonore et touches de fonction en pupitre, avec import de la table des fonctions depuis la page du projet. Réglages du décodeur (CV) des fichiers LokProgrammer, ZIMO, JMRI et CSV expliqués en mots simples."
         },
         "cs": {
           "name": "Dekodéry",
-          "description": "Dekodéry namontované ve vozidlech (ESU, ZIMO a další): model, adresa, rozhraní, zvukový projekt a funkční klávesy jako pult, s načtením tabulky funkcí ze stránky projektu."
+          "description": "Dekodéry namontované ve vozidlech (ESU, ZIMO a další): model, adresa, rozhraní, zvukový projekt a funkční klávesy jako pult, s načtením tabulky funkcí ze stránky projektu. Nastavení dekodéru (CV) ze souborů LokProgrammer, ZIMO, JMRI a CSV srozumitelně vysvětlená."
         },
         "sk": {
           "name": "Dekodéry",
-          "description": "Dekodéry namontované vo vozidlách (ESU, ZIMO a ďalšie): model, adresa, rozhranie, zvukový projekt a funkčné klávesy ako pult, s načítaním tabuľky funkcií zo stránky projektu."
+          "description": "Dekodéry namontované vo vozidlách (ESU, ZIMO a ďalšie): model, adresa, rozhranie, zvukový projekt a funkčné klávesy ako pult, s načítaním tabuľky funkcií zo stránky projektu. Nastavenia dekodéra (CV) zo súborov LokProgrammer, ZIMO, JMRI a CSV zrozumiteľne vysvetlené."
         },
         "hu": {
           "name": "Dekóderek",
-          "description": "A járművekbe épített dekóderek (ESU, ZIMO és mások): típus, cím, csatlakozó, hangprojekt és a funkcióbillentyűk billentyűzetként, a funkciótáblázat betöltésével a projekt oldaláról."
+          "description": "A járművekbe épített dekóderek (ESU, ZIMO és mások): típus, cím, csatlakozó, hangprojekt és a funkcióbillentyűk billentyűzetként, a funkciótáblázat betöltésével a projekt oldaláról. A dekóder beállításai (CV) LokProgrammer-, ZIMO-, JMRI- és CSV-fájlokból, közérthetően."
         },
         "it": {
           "name": "Decoder",
-          "description": "Decoder montati sul materiale rotabile (ESU, ZIMO e altri): modello, indirizzo, interfaccia, progetto sonoro e tasti funzione mostrati come pulsantiera, con caricamento della tabella delle funzioni dalla pagina del progetto."
+          "description": "Decoder montati sul materiale rotabile (ESU, ZIMO e altri): modello, indirizzo, interfaccia, progetto sonoro e tasti funzione mostrati come pulsantiera, con caricamento della tabella delle funzioni dalla pagina del progetto. Impostazioni del decoder (CV) da file LokProgrammer, ZIMO, JMRI e CSV spiegate in parole semplici."
         }
       },
       "added": "2026-12-08",
-      "updated": "2026-12-30"
+      "updated": "2026-12-31"
     },
     {
       "id": "wz-eras-cs-plugin",
