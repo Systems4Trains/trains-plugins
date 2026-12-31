@@ -48,6 +48,98 @@
       "updated": "2026-12-30"
     },
     {
+      "id": "wz-eras-cs-plugin",
+      "repo": "Systems4Trains/railstock-plugin-eras-cs",
+      "version": "0.1.0",
+      "name": "Epoki – Czechosłowacja",
+      "minAppVersion": "0.0.1",
+      "description": "Szczegółowy podział na epoki i okresy modelarskie według normy NEM 805 CZ (1918–1992): lata i to, co je wyróżnia.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Epoki – Czechosłowacja",
+          "description": "Szczegółowy podział na epoki i okresy modelarskie według normy NEM 805 CZ (1918–1992): lata i to, co je wyróżnia."
+        },
+        "en": {
+          "name": "Eras – Czechoslovakia",
+          "description": "Detailed modelling epochs and periods after NEM 805 CZ (1918–1992): years and what marks each of them."
+        },
+        "de": {
+          "name": "Epochen – Tschechoslowakei",
+          "description": "Genaue Einteilung in Epochen und Perioden nach NEM 805 CZ (1918–1992): Zeiträume und ihre Merkmale."
+        },
+        "fr": {
+          "name": "Époques – Tchécoslovaquie",
+          "description": "Découpage détaillé en époques et périodes selon NEM 805 CZ (1918–1992) : années et caractéristiques."
+        },
+        "cs": {
+          "name": "Epochy – Československo",
+          "description": "Podrobné členění na epochy a období podle NEM 805 CZ (1918–1992): roky a jejich znaky."
+        },
+        "sk": {
+          "name": "Epochy – Československo",
+          "description": "Podrobné členenie na epochy a obdobia podľa NEM 805 CZ (1918–1992): roky a ich znaky."
+        },
+        "hu": {
+          "name": "Korszakok – Csehszlovákia",
+          "description": "Részletes korszak- és időszakbeosztás a NEM 805 CZ (1918–1992) szerint: évek és jellemzők."
+        },
+        "it": {
+          "name": "Epoche – Cecoslovacchia",
+          "description": "Suddivisione dettagliata in epoche e periodi secondo NEM 805 CZ (1918–1992): anni e caratteristiche."
+        }
+      },
+      "added": "2026-12-31",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "wz-eras-cz-plugin",
+      "repo": "Systems4Trains/railstock-plugin-eras-cz",
+      "version": "0.1.0",
+      "name": "Epoki – Czechy",
+      "minAppVersion": "0.0.1",
+      "description": "Szczegółowy podział na epoki i okresy modelarskie według normy NEM 805 CZ: lata i to, co je wyróżnia.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Epoki – Czechy",
+          "description": "Szczegółowy podział na epoki i okresy modelarskie według normy NEM 805 CZ: lata i to, co je wyróżnia."
+        },
+        "en": {
+          "name": "Eras – Czechia",
+          "description": "Detailed modelling epochs and periods after NEM 805 CZ: years and what marks each of them."
+        },
+        "de": {
+          "name": "Epochen – Tschechien",
+          "description": "Genaue Einteilung in Epochen und Perioden nach NEM 805 CZ: Zeiträume und ihre Merkmale."
+        },
+        "fr": {
+          "name": "Époques – Tchéquie",
+          "description": "Découpage détaillé en époques et périodes selon NEM 805 CZ : années et caractéristiques."
+        },
+        "cs": {
+          "name": "Epochy – Česko",
+          "description": "Podrobné členění na epochy a období podle NEM 805 CZ: roky a jejich znaky."
+        },
+        "sk": {
+          "name": "Epochy – Česko",
+          "description": "Podrobné členenie na epochy a obdobia podľa NEM 805 CZ: roky a ich znaky."
+        },
+        "hu": {
+          "name": "Korszakok – Csehország",
+          "description": "Részletes korszak- és időszakbeosztás a NEM 805 CZ szerint: évek és jellemzők."
+        },
+        "it": {
+          "name": "Epoche – Cechia",
+          "description": "Suddivisione dettagliata in epoche e periodi secondo NEM 805 CZ: anni e caratteristiche."
+        }
+      },
+      "added": "2026-12-31",
+      "updated": "2026-12-31"
+    },
+    {
       "id": "wz-eras-de-plugin",
       "repo": "Systems4Trains/railstock-plugin-eras-de",
       "version": "0.2.0",
@@ -138,6 +230,52 @@
       },
       "added": "2026-12-10",
       "updated": "2026-12-30"
+    },
+    {
+      "id": "wz-eras-sk-plugin",
+      "repo": "Systems4Trains/railstock-plugin-eras-sk",
+      "version": "0.1.0",
+      "name": "Epoki – Słowacja",
+      "minAppVersion": "0.0.1",
+      "description": "Podział na epoki i podepoki dla Słowacji. Normy NEM nie ma, więc do 1992 według czeskiej NEM 805 CZ, a dalej według historii kolei słowackich.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Epoki – Słowacja",
+          "description": "Podział na epoki i podepoki dla Słowacji. Normy NEM nie ma, więc do 1992 według czeskiej NEM 805 CZ, a dalej według historii kolei słowackich."
+        },
+        "en": {
+          "name": "Eras – Slovakia",
+          "description": "Epochs and periods for Slovakia. There is no NEM standard, so they follow the Czech NEM 805 CZ until 1992 and the history of the Slovak railways after it."
+        },
+        "de": {
+          "name": "Epochen – Slowakei",
+          "description": "Epochen und Perioden für die Slowakei. Eine NEM gibt es nicht: bis 1992 nach der tschechischen NEM 805 CZ, danach nach der Geschichte der slowakischen Bahnen."
+        },
+        "fr": {
+          "name": "Époques – Slovaquie",
+          "description": "Époques et périodes pour la Slovaquie. Il n'existe pas de norme NEM : selon la NEM 805 CZ tchèque jusqu'en 1992, puis selon l'histoire des chemins de fer slovaques."
+        },
+        "cs": {
+          "name": "Epochy – Slovensko",
+          "description": "Epochy a období pro Slovensko. Norma NEM neexistuje, proto do roku 1992 podle české NEM 805 CZ a dále podle historie slovenských železnic."
+        },
+        "sk": {
+          "name": "Epochy – Slovensko",
+          "description": "Epochy a obdobia pre Slovensko. Norma NEM neexistuje, preto do roku 1992 podľa českej NEM 805 CZ a ďalej podľa histórie slovenských železníc."
+        },
+        "hu": {
+          "name": "Korszakok – Szlovákia",
+          "description": "Korszakok és időszakok Szlovákiához. NEM szabvány nincs, ezért 1992-ig a cseh NEM 805 CZ, utána a szlovák vasutak története szerint."
+        },
+        "it": {
+          "name": "Epoche – Slovacchia",
+          "description": "Epoche e periodi per la Slovacchia. Non esiste una norma NEM: fino al 1992 secondo la ceca NEM 805 CZ, poi secondo la storia delle ferrovie slovacche."
+        }
+      },
+      "added": "2026-12-31",
+      "updated": "2026-12-31"
     },
     {
       "id": "wz-eras-it-plugin",
@@ -464,7 +602,7 @@
     {
       "id": "wz-usage-plugin",
       "repo": "Systems4Trains/railstock-plugin-usage",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "name": "Okresy użytkowania",
       "minAppVersion": "0.0.1",
       "description": "Kiedy pojazd był użytkowany: okresy z latami i/lub epokami, przewoźnikiem i uwagami. Zakładka obok „Podstawowych informacji”, kolumna i filtr listy.",
@@ -505,12 +643,104 @@
         }
       },
       "added": "2026-12-12",
-      "updated": "2026-12-30"
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "wz-railway-operators-cs-plugin",
+      "repo": "Systems4Trains/railstock-plugin-railway-operators-cs",
+      "version": "0.1.0",
+      "name": "Przewoźnicy – Czechosłowacja",
+      "minAppVersion": "0.0.1",
+      "description": "Zarządy kolei i przewoźnicy, państwowi, prywatni i historyczni, z logo w polu „Zarząd / przewoźnik”.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Przewoźnicy – Czechosłowacja",
+          "description": "Zarządy kolei i przewoźnicy, państwowi, prywatni i historyczni, z logo w polu „Zarząd / przewoźnik”."
+        },
+        "en": {
+          "name": "Railway operators – Czechoslovakia",
+          "description": "Railways and operators, state, private and historical, with their logos in the “Railway / operator” field."
+        },
+        "de": {
+          "name": "Bahnbetreiber – Tschechoslowakei",
+          "description": "Bahnverwaltungen und Betreiber, staatlich, privat und historisch, mit Logo im Feld „Bahnverwaltung / Betreiber“."
+        },
+        "fr": {
+          "name": "Opérateurs ferroviaires – Tchécoslovaquie",
+          "description": "Réseaux et opérateurs, publics, privés et historiques, avec leur logo dans le champ « Réseau / exploitant »."
+        },
+        "cs": {
+          "name": "Železniční dopravci – Československo",
+          "description": "Železniční správy a dopravci, státní, soukromí i historičtí, s logem v poli „Železniční správa / dopravce“."
+        },
+        "sk": {
+          "name": "Železniční dopravcovia – Československo",
+          "description": "Železničné správy a dopravcovia, štátni, súkromní aj historickí, s logom v poli „Železničná správa / dopravca“."
+        },
+        "hu": {
+          "name": "Vasúttársaságok – Csehszlovákia",
+          "description": "Vasúttársaságok és üzemeltetők – állami, magán és történelmi –, logóval a „Vasúttársaság / üzemeltető” mezőben."
+        },
+        "it": {
+          "name": "Operatori ferroviari – Cecoslovacchia",
+          "description": "Amministrazioni e operatori ferroviari, statali, privati e storici, con il logo nel campo “Amministrazione / impresa”."
+        }
+      },
+      "added": "2026-12-31",
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "wz-railway-operators-cz-plugin",
+      "repo": "Systems4Trains/railstock-plugin-railway-operators-cz",
+      "version": "0.1.0",
+      "name": "Przewoźnicy – Czechy",
+      "minAppVersion": "0.0.1",
+      "description": "Zarządy kolei i przewoźnicy, państwowi, prywatni i historyczni, z logo w polu „Zarząd / przewoźnik”.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Przewoźnicy – Czechy",
+          "description": "Zarządy kolei i przewoźnicy, państwowi, prywatni i historyczni, z logo w polu „Zarząd / przewoźnik”."
+        },
+        "en": {
+          "name": "Railway operators – Czechia",
+          "description": "Railways and operators, state, private and historical, with their logos in the “Railway / operator” field."
+        },
+        "de": {
+          "name": "Bahnbetreiber – Tschechien",
+          "description": "Bahnverwaltungen und Betreiber, staatlich, privat und historisch, mit Logo im Feld „Bahnverwaltung / Betreiber“."
+        },
+        "fr": {
+          "name": "Opérateurs ferroviaires – Tchéquie",
+          "description": "Réseaux et opérateurs, publics, privés et historiques, avec leur logo dans le champ « Réseau / exploitant »."
+        },
+        "cs": {
+          "name": "Železniční dopravci – Česko",
+          "description": "Železniční správy a dopravci, státní, soukromí i historičtí, s logem v poli „Železniční správa / dopravce“."
+        },
+        "sk": {
+          "name": "Železniční dopravcovia – Česko",
+          "description": "Železničné správy a dopravcovia, štátni, súkromní aj historickí, s logom v poli „Železničná správa / dopravca“."
+        },
+        "hu": {
+          "name": "Vasúttársaságok – Csehország",
+          "description": "Vasúttársaságok és üzemeltetők – állami, magán és történelmi –, logóval a „Vasúttársaság / üzemeltető” mezőben."
+        },
+        "it": {
+          "name": "Operatori ferroviari – Cechia",
+          "description": "Amministrazioni e operatori ferroviari, statali, privati e storici, con il logo nel campo “Amministrazione / impresa”."
+        }
+      },
+      "added": "2026-12-31",
+      "updated": "2026-12-31"
     },
     {
       "id": "wz-railway-operators-de-plugin",
       "repo": "Systems4Trains/railstock-plugin-railway-operators-de",
-      "version": "0.2.0",
+      "version": "0.4.1",
       "name": "Przewoźnicy – Niemcy",
       "minAppVersion": "0.0.1",
       "description": "Zarządy kolei i przewoźnicy, państwowi, prywatni i historyczni, z logo w polu „Zarząd / przewoźnik”.",
@@ -551,7 +781,7 @@
         }
       },
       "added": "2026-12-10",
-      "updated": "2026-12-10"
+      "updated": "2026-12-31"
     },
     {
       "id": "wz-railway-operators-pl-plugin",
@@ -598,6 +828,52 @@
       },
       "added": "2026-12-10",
       "updated": "2026-12-10"
+    },
+    {
+      "id": "wz-railway-operators-sk-plugin",
+      "repo": "Systems4Trains/railstock-plugin-railway-operators-sk",
+      "version": "0.1.0",
+      "name": "Przewoźnicy – Słowacja",
+      "minAppVersion": "0.0.1",
+      "description": "Zarządy kolei i przewoźnicy, państwowi, prywatni i historyczni, z logo w polu „Zarząd / przewoźnik”.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Przewoźnicy – Słowacja",
+          "description": "Zarządy kolei i przewoźnicy, państwowi, prywatni i historyczni, z logo w polu „Zarząd / przewoźnik”."
+        },
+        "en": {
+          "name": "Railway operators – Slovakia",
+          "description": "Railways and operators, state, private and historical, with their logos in the “Railway / operator” field."
+        },
+        "de": {
+          "name": "Bahnbetreiber – Slowakei",
+          "description": "Bahnverwaltungen und Betreiber, staatlich, privat und historisch, mit Logo im Feld „Bahnverwaltung / Betreiber“."
+        },
+        "fr": {
+          "name": "Opérateurs ferroviaires – Slovaquie",
+          "description": "Réseaux et opérateurs, publics, privés et historiques, avec leur logo dans le champ « Réseau / exploitant »."
+        },
+        "cs": {
+          "name": "Železniční dopravci – Slovensko",
+          "description": "Železniční správy a dopravci, státní, soukromí i historičtí, s logem v poli „Železniční správa / dopravce“."
+        },
+        "sk": {
+          "name": "Železniční dopravcovia – Slovensko",
+          "description": "Železničné správy a dopravcovia, štátni, súkromní aj historickí, s logom v poli „Železničná správa / dopravca“."
+        },
+        "hu": {
+          "name": "Vasúttársaságok – Szlovákia",
+          "description": "Vasúttársaságok és üzemeltetők – állami, magán és történelmi –, logóval a „Vasúttársaság / üzemeltető” mezőben."
+        },
+        "it": {
+          "name": "Operatori ferroviari – Slovacchia",
+          "description": "Amministrazioni e operatori ferroviari, statali, privati e storici, con il logo nel campo “Amministrazione / impresa”."
+        }
+      },
+      "added": "2026-12-31",
+      "updated": "2026-12-31"
     },
     {
       "id": "wz-railway-operators-it-plugin",
