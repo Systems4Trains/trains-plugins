@@ -2,6 +2,52 @@
   "schema": 2,
   "plugins": [
     {
+      "id": "wz-backup-plugin",
+      "repo": "Systems4Trains/railstock-plugin-backup",
+      "version": "0.1.0",
+      "name": "Backup",
+      "minAppVersion": "0.0.15",
+      "description": "Backup całej bazy razem ze zdjęciami i plikami: dowolnie wiele kopii z datą i godziną, przywracanie, kopiowanie w inne miejsce i wczytywanie z dysku.",
+      "author": "Wojciech Zygmunt <wojzgyzp@gmail.com>",
+      "authorUrl": "https://github.com/wzygmunt",
+      "i18n": {
+        "pl": {
+          "name": "Backup",
+          "description": "Backup całej bazy razem ze zdjęciami i plikami: dowolnie wiele kopii z datą i godziną, przywracanie, kopiowanie w inne miejsce i wczytywanie z dysku."
+        },
+        "en": {
+          "name": "Backup",
+          "description": "Backups of the whole database with its photos and files: any number of copies with date and time, restoring, copying elsewhere and loading from disk."
+        },
+        "de": {
+          "name": "Sicherung",
+          "description": "Sicherungen der gesamten Datenbank mit Fotos und Dateien: beliebig viele Kopien mit Datum und Uhrzeit, Wiederherstellen, Kopieren an einen anderen Ort und Laden vom Datenträger."
+        },
+        "fr": {
+          "name": "Sauvegarde",
+          "description": "Sauvegardes de toute la base avec ses photos et fichiers : autant de copies que voulu avec date et heure, restauration, copie vers un autre emplacement et chargement depuis le disque."
+        },
+        "cs": {
+          "name": "Záloha",
+          "description": "Zálohy celé databáze s fotografiemi a soubory: libovolný počet kopií s datem a časem, obnovení, kopírování jinam a načtení z disku."
+        },
+        "sk": {
+          "name": "Záloha",
+          "description": "Zálohy celej databázy s fotografiami a súbormi: ľubovoľný počet kópií s dátumom a časom, obnovenie, kopírovanie inam a načítanie z disku."
+        },
+        "hu": {
+          "name": "Biztonsági mentés",
+          "description": "A teljes adatbázis mentése fényképekkel és fájlokkal: tetszőleges számú másolat dátummal és idővel, visszaállítás, másolás máshová és betöltés lemezről."
+        },
+        "it": {
+          "name": "Backup",
+          "description": "Backup dell’intero database con foto e file: un numero qualsiasi di copie con data e ora, ripristino, copia altrove e caricamento dal disco."
+        }
+      },
+      "added": "2027-01-01",
+      "updated": "2027-01-01"
+    },
+    {
       "id": "wz-decoders-plugin",
       "repo": "Systems4Trains/railstock-plugin-decoders",
       "version": "0.4.0",
